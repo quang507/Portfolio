@@ -30,3 +30,6 @@ media/*uhd_3840_2160*.mp4
 # Bản xuất chat, không thuộc trang
 chat_data.json
 share_page.html
+
+# Bài test video TTG (Remotion, node_modules, render), không thuộc trang
+ttg-test-a0903/

@@ -667,6 +667,70 @@
         { num: '190', label: 'lượt nhấp từ Google trong cùng 3 tháng, vị trí trung bình 17,5.' }
       ]
     },
+    nyahprint: {
+      kicker: 'Case study · Ấn phẩm bất động sản',
+      title: 'Ny\'ah Phú Định: bộ ấn phẩm bán hàng',
+      subtitle: 'Sale kit, datasheet mẫu nhà, biển bảng và bài đăng cho một khu nhà phố compound ở Quận 8.',
+      year: '2025 – nay',
+      role: 'Lead Visual',
+      scope: 'Thông điệp hình ảnh, tài liệu bán hàng, file in và thi công, bài đăng mạng xã hội',
+      tools: 'Illustrator · Photoshop · InDesign',
+      cover: 'media/npd/cover.jpg',
+      liveUrl: 'https://www.facebook.com/nhaphonyah2016',
+      liveLabel: 'Fanpage dự án ↗',
+      problemHeading: 'Việc cần làm',
+      context: 'Ny\'ah Phú Định là khu nhà phố compound 50 căn ở Quận 8, với các mẫu nhà Fusion, Opus và Cosmo. Tôi phụ trách phần hình ảnh: tài liệu cho đội kinh doanh, biển bảng cho nhà mẫu và công trường, bài đăng cho fanpage.',
+      problems: [
+        {
+          title: 'Tài liệu để sale cầm đi gặp khách',
+          desc: 'Vị trí, mẫu nhà, mặt bằng phải nằm gọn trong vài trang.'
+        },
+        {
+          title: 'Biển bảng cho nhà mẫu và công trường',
+          desc: 'Mỗi vị trí lắp một kích thước, in sai là phải làm lại.'
+        },
+        {
+          title: 'Bài đăng đều cho fanpage',
+          desc: 'Mỗi bài nói một tính năng của nhà, vẫn phải nhận ra cùng một dự án.'
+        }
+      ],
+      steps: [
+        {
+          title: 'Một câu thông điệp, dùng xuyên suốt',
+          desc: '“Sống đẹp hơn chung cư, sinh lời hơn thổ cư” được dựng thành một khối chữ, rồi dùng lại trên standee, hàng rào và backdrop.'
+        },
+        {
+          title: 'Sale kit mở bằng một con số',
+          desc: 'Trang vị trí chỉ có một ý: 18 phút đến Quận 1. Phần còn lại là ba mẫu nhà đặt cạnh nhau để so.'
+        },
+        {
+          title: 'Mỗi mẫu nhà một datasheet',
+          desc: 'Cùng một bố cục: mặt cắt, diện tích từng phòng, mặt bằng từng tầng, vị trí trên sơ đồ phân lô. Mỗi mẫu một màu, nhìn màu là biết đang xem mẫu nào.'
+        },
+        {
+          title: 'File in theo kích thước lắp đặt',
+          desc: 'Hàng rào công trường, khung tranh nhà mẫu, cờ phướn, bảng tên phòng. Mỗi file dựng đúng kích thước của chỗ lắp.'
+        },
+        {
+          title: 'Bài đăng theo tính năng của nhà',
+          desc: 'Mỗi bài một ý: sân thượng, garage, bếp, góc bo tròn. Dịp lễ thì đổi phong cách nhưng giữ logo và cách đặt chữ.'
+        }
+      ],
+      gallery: [
+        { title: 'Thông điệp', images: [['media/npd/typo.jpg', 'Khối chữ thông điệp'], ['media/npd/standee-compound.jpg', 'Standee'], ['media/npd/standee-cong.jpg', 'Standee cổng'], ['media/npd/backdrop-1.jpg', 'Bảng “Sống đẹp hơn chung cư”'], ['media/npd/backdrop-2.jpg', 'Bảng “Sinh lời hơn thổ cư”']] },
+        { title: 'Sale kit', images: [['media/npd/salekit-1.jpg', 'Sale kit, bìa'], ['media/npd/salekit-2.jpg', 'Sale kit, vị trí'], ['media/npd/salekit-4.jpg', 'Sale kit, kết nối'], ['media/npd/salekit-5.jpg', 'Sale kit, ba mẫu nhà']] },
+        { title: 'Leaflet', images: [['media/npd/leaflet-1.jpg', 'Leaflet, mặt 1'], ['media/npd/leaflet-2.jpg', 'Leaflet, mặt 2']] },
+        { title: 'Datasheet mẫu Cosmo Gen 2', images: [['media/npd/ds-1.jpg', 'Datasheet, bìa'], ['media/npd/ds-3.jpg', 'Mặt cắt và diện tích'], ['media/npd/ds-4.jpg', 'Mặt bằng từng tầng'], ['media/npd/ds-2.jpg', 'Vị trí trên sơ đồ phân lô']] },
+        { title: 'In ấn và thi công', images: [['media/npd/hangrao.jpg', 'Hàng rào công trường'], ['media/npd/khung-cosmo.jpg', 'Khung tranh 77,5 × 155 cm'], ['media/npd/co-phuon.jpg', 'Cờ phướn'], ['media/npd/standee-bangiao.jpg', 'Standee lễ bàn giao'], ['media/npd/standee-opus.jpg', 'Standee mẫu Opus'], ['media/npd/khung-ngang.jpg', 'Khung ngang 108,5 × 30 cm'], ['media/npd/bang-ten.jpg', 'Bảng tên phòng']] },
+        { title: 'Bài đăng', images: [['media/npd/post-santhuong.jpg', 'Sân thượng'], ['media/npd/post-bogoc.jpg', 'Góc bo tròn'], ['media/npd/post-garage-2.jpg', 'Garage'], ['media/npd/post-garage-1.jpg', 'Garage'], ['media/npd/6-dac-quyen.jpg', 'Sáu đặc điểm của nhà'], ['media/npd/post-master.jpg', 'Master suite'], ['media/npd/post-giatsay.jpg', 'Giặt sấy tại bếp'], ['media/npd/post-bep.jpg', 'Bếp'], ['media/npd/post-showroom.jpg', 'Showroom tại nhà']] },
+        { title: 'Dịp lễ', images: [['media/npd/le-2010.jpg', '20/10'], ['media/npd/le-halloween.jpg', 'Halloween'], ['media/npd/le-trungthu.jpg', 'Trung thu'], ['media/npd/le-giangsinh.jpg', 'Giáng sinh']] }
+      ],
+      results: [
+        { num: '1 thông điệp', label: 'đi từ khối chữ ra standee, hàng rào và backdrop.' },
+        { num: '5 datasheet', label: 'cho các mẫu nhà, cùng một bố cục.' },
+        { num: '18 tháng', label: 'đăng bài đều trên fanpage, từ 4/2025 tới 10/2026.' }
+      ]
+    },
     vslv: {
       kicker: 'Case study · App học tập',
       title: 'VSLV, app học ngôn ngữ ký hiệu Việt Nam',
@@ -808,6 +872,33 @@
     return modal;
   }
 
+  // Phóng to ảnh trong thư viện của case study
+  function ensureZoom() {
+    let z = document.getElementById('csZoom');
+    if (z) return z;
+    z = document.createElement('div');
+    z.id = 'csZoom';
+    z.className = 'cs-zoom';
+    z.innerHTML = '<img alt="">';
+    document.body.appendChild(z);
+    z.addEventListener('click', () => z.classList.remove('open'));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && z.classList.contains('open')) {
+        z.classList.remove('open');
+        e.stopImmediatePropagation();
+      }
+    }, true);
+    return z;
+  }
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest && e.target.closest('.cs-gal-row img');
+    if (!img) return;
+    const z = ensureZoom();
+    z.querySelector('img').src = img.src;
+    z.querySelector('img').alt = img.alt;
+    z.classList.add('open');
+  });
+
   window.openCaseStudy = function (key) {
     const data = CASE_STUDIES[key];
     if (!data) return;
@@ -839,6 +930,16 @@
         <div class="cs-metric-label">${m.label}</div>
       </div>
     `).join('');
+
+    const galleryHtml = (data.gallery || []).map((g) => `
+      <div class="cs-gal">
+        <div class="cs-gal-title">${g.title}</div>
+        <div class="cs-gal-row">
+          ${g.images.map((im) => `<img src="${im[0]}" alt="${im[1]}" title="${im[1]}" loading="lazy">`).join('')}
+        </div>
+      </div>
+    `).join('');
+    const resultIndex = galleryHtml ? '04' : '03';
 
     const linksHtml = [
       data.liveUrl ? `<a href="${data.liveUrl}" target="_blank" rel="noopener" class="pricing-btn" style="background:#000; color:#FAFAFA; padding: 12px 24px; font-size: 14px;">${data.liveLabel}</a>` : '',
@@ -879,7 +980,7 @@
         <div class="cs-section">
           <div>
             <div class="cs-sec-index">01</div>
-            <h3 class="cs-sec-heading">Vấn đề</h3>
+            <h3 class="cs-sec-heading">${data.problemHeading || 'Vấn đề'}</h3>
           </div>
           <div class="cs-sec-content">
             <p>${data.context}</p>
@@ -901,9 +1002,19 @@
           </div>
         </div>
 
+        ${galleryHtml ? `
+        <div class="cs-section cs-wide">
+          <div class="cs-wide-head">
+            <div class="cs-sec-index">03</div>
+            <h3 class="cs-sec-heading">Ấn phẩm</h3>
+            <span class="cs-wide-hint">Bấm vào ảnh để xem lớn</span>
+          </div>
+          ${galleryHtml}
+        </div>` : ''}
+
         <div class="cs-section">
           <div>
-            <div class="cs-sec-index">03</div>
+            <div class="cs-sec-index">${resultIndex}</div>
             <h3 class="cs-sec-heading">Kết quả</h3>
           </div>
           <div class="cs-sec-content">

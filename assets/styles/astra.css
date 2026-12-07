@@ -2691,3 +2691,31 @@ button.tool-badge:focus-visible { outline: 2px solid #111; outline-offset: 2px; 
   .planets-arc-wrap a:nth-child(3) img { width: 58px !important; height: 58px !important; }
   .planets-arc-wrap a:nth-child(4) img { width: 42px !important; height: 42px !important; }
 }
+
+/* ===== Case study: thư viện ảnh ấn phẩm ===== */
+.cs-section.cs-wide { display: block; }
+.cs-wide-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.cs-wide-head .cs-sec-index { margin: 0; }
+.cs-wide-head .cs-sec-heading { margin: 0; }
+.cs-wide-hint { font-size: 13px; color: var(--text-dark-subtle); }
+.cs-gal { margin-top: 28px; }
+.cs-gal-title { font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-dark-subtle); margin-bottom: 12px; }
+.cs-gal-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.cs-gal-row img {
+  height: 190px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  background: #FFFFFF;
+  border: 1px solid #DEDCD9;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cs-gal-row img:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12); }
+.cs-zoom { position: fixed; inset: 0; z-index: 100000; background: rgba(8, 10, 9, 0.94); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+.cs-zoom.open { display: flex; }
+.cs-zoom img { max-width: 100%; max-height: 100%; object-fit: contain; }
+@media (max-width: 820px) {
+  .cs-gal-row img { height: 130px; }
+}
