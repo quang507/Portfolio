@@ -731,6 +731,56 @@
         { num: '18 tháng', label: 'đăng bài đều trên fanpage, từ 4/2025 tới 10/2026.' }
       ]
     },
+    lincoln: {
+      kicker: 'Case study · Bài test tuyển dụng · Video 3D',
+      title: 'Lancaster Lincoln: 15 giây cho căn A.09.03',
+      subtitle: 'Clip đi từ mặt bằng tầng tới một căn hộ 3D có vật liệu, bóng đổ, diện tích và mã căn. Khối 3D dựng từ chính bản vẽ.',
+      year: '11/2026',
+      role: 'Làm một mình',
+      scope: 'Đọc bản vẽ, dựng 3D, diễn hoạt, đặt chữ, âm thanh',
+      tools: 'Blender · Remotion · Python',
+      cover: 'media/ttg/poster.jpg',
+      video: 'media/ttg/lincoln-a0903.mp4',
+      problemHeading: 'Đề bài',
+      context: 'Đề cho bản vẽ PDF mặt bằng tầng 9–18 tháp A và yêu cầu một clip tối đa 15 giây: đi từ mặt bằng tầng tới căn A.09.03, có 3D, bóng đổ, vật liệu, diện tích và mã căn.',
+      problems: [
+        {
+          title: 'Số liệu phải khớp bản vẽ',
+          desc: 'Người xem là người làm dự án, sai mã căn hay diện tích là thấy ngay. Email đề ghi 4 phòng ngủ, bản vẽ ghi 3, tôi dựng theo bản vẽ và ghi rõ chỗ lệch khi nộp.'
+        },
+        {
+          title: 'Khối 3D phải đúng mặt bằng',
+          desc: 'Mấy bản thử đầu dùng 3D do AI sinh: tường lệch, vật liệu tự bịa. Tôi bỏ cách đó và dựng lại từ bản vẽ.'
+        }
+      ],
+      steps: [
+        {
+          title: 'Lấy tường từ file PDF',
+          desc: 'Bản vẽ là file vector, nên một script Python đọc thẳng nét tường của căn A.09.03. Kích thước trong 3D vì vậy đúng như bản vẽ.'
+        },
+        {
+          title: 'Dựng căn hộ trong Blender',
+          desc: 'Tường, sàn, kính và nội thất dựng từ dữ liệu đó. Vật liệu theo nhà mẫu của dự án chị em: đá travertine, sàn gỗ óc chó xương cá, tủ sơn xám be. Nắng chiều, vì hai mặt thoáng của căn nhìn về Tây Nam và Tây Bắc.'
+        },
+        {
+          title: 'Mặt bằng mọc thành 3D',
+          desc: 'Clip mở bằng bản vẽ cả tầng, khoanh căn A.09.03, rồi cho mặt bằng căn dựng lên thành khối 3D có bóng đổ.'
+        },
+        {
+          title: 'Chữ và âm thanh',
+          desc: 'Mã căn, diện tích tim tường, diện tích thông thủy và hướng nhìn đặt bằng Montserrat, theo cách đặt chữ trong teaser của dự án. Ráp trong Remotion, tiếng động lấy từ thư viện CC0.'
+        }
+      ],
+      galleryHeading: 'Khung hình',
+      gallery: [
+        { title: 'Ba bước trong 15 giây', images: [['media/ttg/floorplan.jpg', 'Mặt bằng tầng 9–18, tháp A'], ['media/ttg/unit-plan.jpg', 'Mặt bằng căn A.09.03'], ['media/ttg/unit-3d.jpg', 'Mặt bằng dựng lên thành 3D'], ['media/ttg/poster.jpg', 'Khung cuối: diện tích và hướng nhìn']] }
+      ],
+      results: [
+        { num: '15 giây', label: 'từ mặt bằng tầng tới căn hộ 3D, đúng thời lượng đề cho.' },
+        { num: '119,3 m²', label: 'diện tích tim tường trên clip, lấy đúng số trên bản vẽ. Thông thủy 111,5 m².' },
+        { num: '0', label: 'khối 3D do AI sinh trong bản nộp. Hình khối lấy từ bản vẽ.' }
+      ]
+    },
     vslv: {
       kicker: 'Case study · App học tập',
       title: 'VSLV, app học ngôn ngữ ký hiệu Việt Nam',
@@ -879,24 +929,48 @@
     z = document.createElement('div');
     z.id = 'csZoom';
     z.className = 'cs-zoom';
+    z.setAttribute('role', 'dialog');
+    z.setAttribute('aria-modal', 'true');
+    z.setAttribute('aria-label', 'Ảnh phóng to, bấm để đóng');
+    z.tabIndex = -1;
     z.innerHTML = '<img alt="">';
     document.body.appendChild(z);
-    z.addEventListener('click', () => z.classList.remove('open'));
+    z.addEventListener('click', closeZoom);
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && z.classList.contains('open')) {
-        z.classList.remove('open');
+      if (z.classList.contains('open') && (e.key === 'Escape' || e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
         e.stopImmediatePropagation();
+        closeZoom();
       }
     }, true);
     return z;
   }
-  document.addEventListener('click', (e) => {
-    const img = e.target.closest && e.target.closest('.cs-gal-row img');
-    if (!img) return;
+  let zoomOpener = null;
+  function openZoom(img) {
     const z = ensureZoom();
+    zoomOpener = img;
     z.querySelector('img').src = img.src;
     z.querySelector('img').alt = img.alt;
     z.classList.add('open');
+    z.focus();
+  }
+  function closeZoom() {
+    const z = document.getElementById('csZoom');
+    if (!z) return;
+    z.classList.remove('open');
+    if (zoomOpener) zoomOpener.focus();
+    zoomOpener = null;
+  }
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest && e.target.closest('.cs-gal-row img');
+    if (img) openZoom(img);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const img = e.target.closest && e.target.closest('.cs-gal-row img');
+    if (!img) return;
+    e.preventDefault();
+    openZoom(img);
   });
 
   window.openCaseStudy = function (key) {
@@ -935,7 +1009,7 @@
       <div class="cs-gal">
         <div class="cs-gal-title">${g.title}</div>
         <div class="cs-gal-row">
-          ${g.images.map((im) => `<img src="${im[0]}" alt="${im[1]}" title="${im[1]}" loading="lazy">`).join('')}
+          ${g.images.map((im) => `<img src="${im[0]}" alt="${im[1]}" title="${im[1]}" loading="lazy" tabindex="0" role="button" aria-label="Xem lớn: ${im[1]}">`).join('')}
         </div>
       </div>
     `).join('');
@@ -972,9 +1046,13 @@
         </div>
       </div>
 
+      ${data.video ? `
+      <div class="cs-cover-wrap is-video">
+        <video src="${data.video}" poster="${data.cover}" class="cs-cover-video" controls playsinline preload="metadata"></video>
+      </div>` : `
       <div class="cs-cover-wrap">
         <img src="${data.cover}" alt="${data.title}" class="cs-cover-img">
-      </div>
+      </div>`}
 
       <div class="cs-body">
         <div class="cs-section">
@@ -1006,7 +1084,7 @@
         <div class="cs-section cs-wide">
           <div class="cs-wide-head">
             <div class="cs-sec-index">03</div>
-            <h3 class="cs-sec-heading">Ấn phẩm</h3>
+            <h3 class="cs-sec-heading">${data.galleryHeading || 'Ấn phẩm'}</h3>
             <span class="cs-wide-hint">Bấm vào ảnh để xem lớn</span>
           </div>
           ${galleryHtml}
@@ -1028,6 +1106,7 @@
       ${linksHtml ? `<div class="cs-footer-bar"><div style="display: flex; gap: 12px; flex-wrap: wrap;">${linksHtml}</div></div>` : ''}
     `;
 
+    modal.setAttribute('aria-label', 'Case study: ' + data.title.replace(/\\'/g, "'"));
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
     modal.scrollTop = 0;
@@ -1036,6 +1115,7 @@
   window.closeCaseStudy = function () {
     const modal = document.getElementById('csModal');
     if (!modal) return;
+    modal.querySelectorAll('video').forEach((v) => v.pause());
     modal.classList.remove('open');
     document.body.style.overflow = '';
   };

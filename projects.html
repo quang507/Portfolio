@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Astra CSS -->
-  <link rel="stylesheet" href="assets/styles/astra.css?v=3.6">
+  <link rel="stylesheet" href="assets/styles/astra.css?v=3.7">
 </head>
 <body>
 
@@ -114,9 +114,24 @@
           <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web và app</button>
           <button class="filter-btn" type="button" data-filter="photo" aria-pressed="false">Ảnh</button>
           <button class="filter-btn" type="button" data-filter="design" aria-pressed="false">Thương hiệu và in ấn</button>
+          <button class="filter-btn" type="button" data-filter="motion" aria-pressed="false">Video và 3D</button>
         </div>
 
         <div class="projects-gallery-grid">
+          <div class="project-work-card" data-cat="motion">
+            <img src="media/ttg/poster.jpg" alt="Căn hộ A.09.03 dựng 3D" class="project-work-thumb" loading="lazy">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">Bài test · Video 3D</span>
+              </div>
+              <h3 class="project-work-title">Lancaster Lincoln, căn A.09.03</h3>
+              <p class="project-work-desc">Clip 15 giây đi từ mặt bằng tầng tới căn hộ 3D. Tường lấy thẳng từ bản vẽ PDF, dựng trong Blender, chữ ráp trong Remotion.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('lincoln')">Xem case study</button>
+              </div>
+            </div>
+          </div>
+
           <div class="project-work-card" data-cat="photo">
             <img src="media/nyah-photo-1.jpg" alt="Ny'ah Phú Định" class="project-work-thumb" loading="lazy">
             <div class="project-work-body">
@@ -367,7 +382,7 @@
     </div>
   </footer>
 
-  <script src="assets/astra.js?v=3.6"></script>
+  <script src="assets/astra.js?v=3.7"></script>
   <script>
     // Filter logic
     const filterBtns = document.querySelectorAll('.filter-btn');

@@ -18,7 +18,7 @@
   --text-light-subtle: #878787;
   --text-dark-primary: #000000;
   --text-dark-muted: #686963;
-  --text-dark-subtle: #878787;
+  --text-dark-subtle: #6b6b6b;
   
   /* Borders & Dividers */
   --border-light: rgba(255, 255, 255, 0.14);
@@ -2372,6 +2372,14 @@ a, button, [role="button"], .contact-pill, .menu-trigger-btn, .menu-close-btn, .
   object-fit: cover;
   object-position: top center;
 }
+.cs-cover-wrap.is-video { max-height: none; background: #000; }
+.cs-cover-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
 .cs-body {
   padding: 48px;
   display: flex;
@@ -2713,6 +2721,7 @@ button.tool-badge:focus-visible { outline: 2px solid #111; outline-offset: 2px; 
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 .cs-gal-row img:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12); }
+.cs-gal-row img:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
 .cs-zoom { position: fixed; inset: 0; z-index: 100000; background: rgba(8, 10, 9, 0.94); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
 .cs-zoom.open { display: flex; }
 .cs-zoom img { max-width: 100%; max-height: 100%; object-fit: contain; }
