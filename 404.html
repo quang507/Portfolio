@@ -56,7 +56,7 @@
   <script>
     // Trang 404 có thể hiện ở bất kỳ đường dẫn nào, nên link phải tính từ gốc của site.
     (function () {
-      var base = location.pathname.indexOf('/Porfolio/') === 0 ? '/Porfolio/' : '/';
+      var base = location.pathname.indexOf('/Portfolio/') === 0 ? '/Portfolio/' : '/';
       document.querySelectorAll('a[data-page]').forEach(function (a) {
         a.setAttribute('href', base + a.getAttribute('data-page'));
       });
