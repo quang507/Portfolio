@@ -492,400 +492,666 @@
   }
 
   // =========================================================================
-  // 14. CASE STUDY (popup: Vấn đề / Cách làm / Kết quả)
+  // =========================================================================
+  // 14. HỒ SƠ DỰ ÁN (cấu trúc mục linh hoạt theo đúng bản chất từng dự án)
   // =========================================================================
   const CASE_STUDIES = {
+    hygge: {
+      kicker: 'UX research và UI app di động · Đồ án khóa học',
+      title: 'hygge, app tập trung không gây áp lực',
+      subtitle: 'Đồ án khóa UX Research & Strategy, đề tài FOMO và mất phương hướng khi học. Làm từ nghiên cứu, persona và luồng tới 146 màn hình trên Figma, kèm một bản demo chạy được.',
+      year: '2026',
+      role: 'Làm một mình: nghiên cứu, UX/UI, minh họa và bản demo',
+      scope: 'Nghiên cứu từ nguồn công khai, persona và hành trình, user story, sơ đồ trang, 13 luồng, design system, màn hình hi-fi, bản demo',
+      tools: 'Figma · FigJam · Expo (React Native) · Google Flow',
+      cover: 'media/hygge/cover.jpg',
+      liveUrl: 'https://hygge-demo.vercel.app/?demo',
+      liveLabel: 'Mở bản demo ↗',
+      sections: [
+        {
+          heading: 'Người học vướng ở đâu',
+          lead: 'Đề bài của khóa là FOMO và Purpose Paralysis: muốn học quá nhiều thứ nên không bắt đầu được thứ nào. Trong khuôn khổ khóa học tôi không phỏng vấn được người thật, nên gom bằng chứng từ review trên kho ứng dụng, diễn đàn và bài nghiên cứu công khai, rồi nhóm lại thành 6 insight, một persona và hành trình 5 chặng.',
+          callout: 'Điều lặp lại nhiều nhất: người học cầm điện thoại lên để làm một việc, rồi bị kéo sang việc khác chỉ sau một chạm. Vì vậy hygge chỉ làm hai việc: giữ cho điện thoại yên trong lúc tập trung và ghi lại việc vừa làm xong.'
+        },
+        {
+          heading: 'Một lượt tập trung',
+          flow: [
+            { step: '01 · MỞ APP', title: 'Vào thẳng căn phòng', desc: 'Không tài khoản, không màn hướng dẫn. Nhạc lofi đã bật, mở chỉ để nghe cũng được.' },
+            { step: '02 · BẮT ĐẦU', title: 'Bấm FOCUS', desc: 'Lần đầu app hỏi một lần những app nào vẫn được mở. Chỉ chặn trong lúc đồng hồ chạy.' },
+            { step: '03 · TRONG LƯỢT', title: 'Ghi ý chợt nhớ', desc: 'Ý vừa nảy ra được cất vào Archive để xử lý sau, không phải rời việc đang làm.' },
+            { step: '04 · KẾT THÚC', title: 'Một dòng lên Tường', desc: 'Hết 25 hoặc 50 phút, viết một dòng về việc vừa làm rồi nghỉ.' }
+          ],
+          ia: {
+            label: 'Những gì có trong file Figma',
+            items: ['Tóm tắt nghiên cứu', 'Persona và hành trình', 'Concept', 'Sơ đồ trang', '13 luồng người dùng', 'Design system', '146 màn hình hi-fi']
+          }
+        },
+        {
+          heading: 'Các quyết định thiết kế',
+          cards: [
+            {
+              title: 'Không hỏi gì trước khi vào phòng',
+              desc: 'Mỗi quyền chỉ được hỏi khi lợi ích đã rõ: chặn app ở lần bấm FOCUS đầu tiên, thông báo ở lần nghỉ đầu tiên, tài khoản khi đã có thứ đáng giữ. Bước nào cũng bỏ qua được.'
+            },
+            {
+              title: 'Căn phòng là bảng điều khiển',
+              desc: 'Chạm cửa sổ để đổi mưa, tuyết hay gió; chạm lò sưởi để chỉnh lửa; chạm máy hát để chọn nhạc. Không có bảng cài đặt âm thanh riêng.'
+            },
+            {
+              title: 'Phần thưởng không tạo áp lực',
+              desc: 'Cứ 60 phút tập trung cộng dồn thì phòng có thêm một món đồ. Không streak, không xu, không thanh tiến độ, và nghỉ vài ngày cũng không mất gì.'
+            },
+            {
+              title: 'Tường ghi lại bằng lời của người dùng',
+              desc: 'Mỗi lượt để lại một dòng tự viết thay cho điểm số. Cuối tuần app cộng số phút tập trung, người dùng có thể gửi cho bạn bè nếu muốn.'
+            }
+          ]
+        },
+        {
+          heading: 'Tìm hình cho căn phòng',
+          steps: [
+            {
+              title: 'Hai hướng đầu bị loại',
+              desc: 'Bản nền xanh navy với chữ có chân và ảnh chụp trông như giao diện AI dựng sẵn. Bản phòng 2D phẳng thì mất cảm giác có một chỗ để ngồi vào.'
+            },
+            {
+              title: 'Chuyển sang phòng gác xép nhìn từ góc chéo',
+              desc: 'Phòng có bàn học, lò sưởi, giường gác và thú cưng, thêm vùng sáng ấm của đèn và lửa. Bố cục dựng trên Figma, tranh hoàn thiện bằng Google Flow rồi tách lớp để cửa sổ, lò sưởi và máy hát bấm được.'
+            },
+            {
+              title: 'Phòng lớn dần theo số phút tập trung',
+              desc: 'Sau 9 món đồ, phòng nới thành hình chữ L có góc bếp và ban công. Xa hơn là thư viện, công viên và cái hồ để đổi chỗ ngồi.'
+            }
+          ]
+        },
+        {
+          heading: 'Căn phòng và màn hình trong app',
+          wide: true,
+          gallery: [
+            { title: 'Tranh phòng và hai màn chính của bản demo', images: [['media/hygge/rooms.jpg', 'Phòng ban ngày và ban đêm, bản vuông và bản chữ L'], ['media/hygge/app.jpg', 'Màn phòng và màn đang tập trung']] }
+          ]
+        },
+        {
+          heading: 'Hiện trạng',
+          metrics: [
+            { num: '146 màn hình', label: 'trong 13 luồng trên Figma, từ mở app tới chia sẻ tuần.' },
+            { num: '31 user story', label: 'xếp ưu tiên theo MoSCoW và chia thành 3 bản phát hành.' },
+            { num: 'Demo web', label: 'dựng bằng Expo. Chưa test với người dùng thật, mới qua các vòng tự chấm theo thang PURE.' }
+          ]
+        }
+      ]
+    },
     nyah: {
-      kicker: 'Case study · Bất động sản',
+      kicker: 'Ảnh kiến trúc và landing page · Bất động sản',
       title: 'Ny\'ah Phú Định và Villa Ny\'ah',
-      subtitle: 'Ảnh thật, landing page và công cụ tìm ảnh cho hai dự án nhà ở của Nhã Đạt.',
+      subtitle: 'Chụp ảnh căn mẫu, thiết kế và dựng landing page, rồi sửa bố cục theo bản ghi phiên Microsoft Clarity cho hai dự án nhà ở của Nhã Đạt.',
       year: '2025 – nay',
-      role: 'Lead Visual & Design Engineer',
-      scope: 'Chụp ảnh kiến trúc, thiết kế giao diện, dựng landing page, đo hành vi người xem',
-      tools: 'Figma · Clarity · GA4 · Search Console · Python (CLIP, FAISS)',
+      role: 'Phụ trách hình ảnh và giao diện tại Nhã Đạt',
+      scope: 'Chụp ảnh kiến trúc, thiết kế giao diện, dựng landing page, đọc heatmap và sửa form',
+      tools: 'Figma · Clarity · GA4 · Search Console',
       cover: 'media/nyah-photo-2.jpg',
       liveUrl: 'https://polite-hamster-cf3510.netlify.app/',
       liveLabel: 'Xem landing page Villa Ny\'ah ↗',
-      context: 'Nhã Đạt bán nhà phố compound ở Quận 8 và biệt thự ven sông. Người mua nhà giá trị lớn thường không tin ảnh phối cảnh 3D, nên trang web phải cho họ thấy căn nhà thật trước khi họ chịu để lại số điện thoại. Tôi phụ trách hình ảnh và giao diện cho cả hai dự án.',
-      problems: [
+      sections: [
         {
-          title: 'Ảnh 3D không tạo được niềm tin',
-          desc: 'Ảnh render, hoặc ảnh chụp cháy sáng và méo góc, làm không gian trông giả. Người xem rời trang sớm.'
+          heading: 'Người xem rời trang ở đâu',
+          lead: 'Nhã Đạt bán nhà phố compound 50 căn ở Quận 8 và biệt thự ven sông. Người mua nhà giá trị lớn rất cảnh giác với ảnh phối cảnh 3D. Khi gắn Microsoft Clarity và GA4 lên bản trang đích đầu tiên, tôi thấy rõ ba điểm nghẽn làm khách rời trang trước khi kịp xem mặt bằng.',
+          callout: 'Trên bản ghi phiên di động của Clarity, phần lớn người xem dừng cuộn ngay đoạn chữ giới thiệu đầu trang, chưa từng chạm tới khu vực mặt bằng tầng và nút đặt lịch ở cuối trang.',
+          cards: [
+            {
+              title: 'Phối cảnh 3D thiếu sức thuyết phục',
+              desc: 'Ảnh render bóng bẩy hoặc ảnh chụp bị lóa cửa sổ làm không gian trông giả, người xem thoát trang nhanh.'
+            },
+            {
+              title: 'Thông tin quan trọng nằm quá sâu',
+              desc: 'Khách vào bằng điện thoại từ quảng cáo muốn thấy ngay nhà thật, diện tích và hướng nhà, nhưng lại vướng khối văn bản mở đầu quá dài.'
+            },
+            {
+              title: 'Form đăng ký gây ngại',
+              desc: 'Hỏi nhiều thông tin cá nhân trong khi khách chỉ mới muốn hẹn ngày ghé xem nhà mẫu thực tế.'
+            },
+            {
+              title: 'Đội sale tìm ảnh công trình quá lâu',
+              desc: 'Kho tư liệu có hơn 10.000 file ảnh theo từng đợt thi công. Khách hỏi một góc phòng cụ thể là sale phải mở từng thư mục tìm bằng mắt.'
+            }
+          ]
         },
         {
-          title: 'Chữ nhiều, ảnh căn mẫu nằm quá sâu',
-          desc: 'Xem lại các phiên truy cập trên Clarity, tôi thấy người dùng điện thoại hay dừng cuộn ở đoạn giới thiệu dài, chưa tới mặt bằng và nút đặt lịch.'
+          heading: 'Trước và sau khi đọc heatmap',
+          compare: {
+            beforeLabel: 'Bản đầu tiên',
+            beforeItems: [
+              'Mở đầu bằng phối cảnh 3D bóng bẩy và đoạn văn giới thiệu dài, khách lướt điện thoại bỏ đi trước khi thấy mặt bằng.',
+              'Form đăng ký nằm ở cuối trang, hỏi nhiều trường nên tỷ lệ bỏ dở cao.',
+              'Đội sale phải tìm tay trong hơn 10.000 file ảnh mỗi khi khách hỏi xem góc thực tế.'
+            ],
+            afterLabel: 'Bản sửa theo heatmap',
+            afterItems: [
+              'Đưa ảnh chụp HDR căn mẫu thật lên ngay màn hình đầu tiên, giữ được chi tiết nắng và cảnh ngoài cửa sổ.',
+              'Cắt đoạn mở đầu dài, gom mặt bằng tầng, tiện ích và tiến độ thành các thẻ lướt nhanh; chỉnh tiêu đề theo từ khóa Search Console.',
+              'Rút form đặt lịch còn đúng 2 ô (Tên, Số điện thoại), ghim thanh đặt lịch cố định ở mép màn hình và viết thêm công cụ Tìm Hình Quang (Python, CLIP, FAISS) cho đội sale.'
+            ]
+          }
         },
         {
-          title: 'Tìm ảnh cho đội kinh doanh rất chậm',
-          desc: 'Kho ảnh công trình có hơn 10.000 file. Mỗi lần khách hỏi một góc chụp là phải lục thư mục bằng tay.'
+          heading: 'Ảnh căn mẫu và giao diện trang đích',
+          wide: true,
+          gallery: [
+            { title: 'Ảnh chụp thực tế và màn hình landing page', images: [['media/nyah-photo-1.jpg', 'Mặt tiền khu compound Ny\'ah Phú Định'], ['media/nyah-photo-2.jpg', 'Không gian căn mẫu'], ['media/nyah-photo-3.jpg', 'Góc nội thất chụp HDR'], ['media/shot-nyah-landing.jpg', 'Giao diện landing page Villa Ny\'ah']] }
+          ]
         },
         {
-          title: 'Khách ngại điền form',
-          desc: 'Họ muốn biết diện tích, hướng nhà và lịch thanh toán trước khi để lại thông tin.'
+          heading: 'Sau khi sửa',
+          metrics: [
+            { num: '2 ô nhập', label: 'trên form đặt lịch xem nhà mẫu sau khi lược bỏ các trường gây cản trở.' },
+            { num: '< 2 giây', label: 'để truy xuất đúng góc ảnh cần gửi khách trong kho hơn 10.000 file.' },
+            { num: '50 căn', label: 'compound Ny\'ah Phú Định dùng thống nhất một bộ ảnh thật từ web tới ấn phẩm.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Chụp lại bằng ảnh thật',
-          desc: 'Tôi chụp ngoại thất, ban công, phòng khách và bếp căn mẫu bằng HDR bracketing để giữ được cảnh ngoài cửa sổ. Ảnh thật thay ảnh 3D ngay ở màn hình đầu tiên.'
-        },
-        {
-          title: 'Rút chữ, đưa căn mẫu lên trên',
-          desc: 'Dựa vào heatmap, bản ghi phiên trên Clarity và số liệu GA4, tôi cắt đoạn chữ đầu trang và gom mặt bằng, tiện ích, tiến độ thành các thẻ dễ lướt trên điện thoại. Từ khóa tìm kiếm theo khu vực thì chỉnh theo Search Console.'
-        },
-        {
-          title: 'Form ngắn, nút đặt lịch luôn hiện',
-          desc: 'Form chỉ còn 2 trường. Nút đặt lịch tham quan nằm cố định trên màn hình.'
-        },
-        {
-          title: 'Viết công cụ tìm ảnh bằng mô tả',
-          desc: 'Tôi viết Tìm Hình Quang bằng Python, Streamlit, CLIP và FAISS. Gõ mô tả tiếng Việt như “phòng khách căn mẫu có nắng chiều” là ra đúng ảnh.'
-        }
-      ],
-      results: [
-        { num: '< 2 giây', label: 'để tìm một ảnh trong kho hơn 10.000 file.' },
-        { num: '50 căn', label: 'compound Ny\'ah Phú Định dùng chung một bộ ảnh thật cho web và ấn phẩm mở bán.' },
-        { num: '2 trường', label: 'là tất cả những gì form đặt lịch hỏi.' }
       ]
     },
     goi: {
-      kicker: 'Case study · Bao bì',
+      kicker: 'Nhận diện, design system và website · Xưởng in bao bì',
       title: 'Xưởng bao bì GÓI',
-      subtitle: 'Nhận diện, website 11 trang và bot báo giá hộp giấy cho một xưởng in.',
+      subtitle: 'Làm nhận diện, chụp ảnh sản phẩm, sắp lại luồng đặt in hộp giấy trên website 11 trang và thiết kế hội thoại cho bot báo giá.',
       year: '2025 – 2026',
-      role: 'Design Engineer',
-      scope: 'Nhận diện thương hiệu, design system, ảnh sản phẩm, code website, viết bot báo giá',
-      tools: 'Figma · Python · Gemini API',
+      role: 'Thiết kế nhận diện, giao diện và dựng web',
+      scope: 'Kiến trúc thông tin, design system trên Figma, chụp ảnh mẫu, code 11 trang web và bot báo giá',
+      tools: 'Figma · HTML/CSS/JS · Python · Gemini API',
       cover: 'media/goi-1.jpg',
       liveUrl: 'https://goi-v2.vercel.app',
       liveLabel: 'Mở website GÓI ↗',
-      context: 'Khách đặt hộp giấy thường là chủ thương hiệu nhỏ, không rành định lượng giấy, sóng carton hay khuôn bế, nên gửi yêu cầu thiếu thông tin. Phía xưởng thì tính giá bằng tay trên Excel cho từng yêu cầu. Khách chờ lâu và bỏ đi.',
-      problems: [
+      repoUrl: 'https://github.com/quang507/WebGoi',
+      sections: [
         {
-          title: 'Khách không hiểu thuật ngữ in',
-          desc: 'Chỉ đọc chữ thì khó phân biệt hộp âm dương, hộp nắp gài, hộp rút hay các loại giấy.'
+          heading: 'Chủ shop nhỏ vướng gì khi đặt in hộp',
+          lead: 'Khách tìm đến xưởng GÓI phần lớn là chủ thương hiệu đồ ăn, mỹ phẩm, quà Tết quy mô nhỏ. Họ biết món hàng của mình nặng bao nhiêu nhưng lại không rành định lượng giấy GSM, sóng carton hay khuôn cấn bế. Ở chiều ngược lại, nhân viên xưởng phải gõ Excel tính khổ giấy bằng tay cho từng tin nhắn hỏi giá lẻ tẻ.',
+          cards: [
+            {
+              title: 'Quá nhiều thuật ngữ nhà in',
+              desc: 'Đọc chữ "Ivory 350gsm cán màng mờ" hay "hộp âm dương nắp chụp" không giúp khách hình dung hộp cầm trên tay cứng đến đâu.'
+            },
+            {
+              title: 'Không biết bắt đầu từ bước nào',
+              desc: 'Khách mới mở quán chưa có kích thước hộp, trong khi khách đặt in lại đã có sẵn quy cách. Một form báo giá kỹ thuật cứng nhắc sẽ làm nhóm khách mới bỏ cuộc.'
+            },
+            {
+              title: 'Ngại hỏi vì sợ số lượng tối thiểu lớn',
+              desc: 'Nhiều xưởng in giấu giá và giấu mức nhận in tối thiểu, khiến chủ shop nhỏ ngại nhắn tin hoặc hỏi xong mới biết vượt ngân sách.'
+            },
+            {
+              title: 'Chờ báo giá tay quá lâu',
+              desc: 'Giá hộp phụ thuộc ba chiều dài, rộng, cao để xếp số con trên tờ giấy in lớn cộng thêm công gia công, nhân viên tính nhẩm chậm và dễ lệch giá giữa các ca.'
+            }
+          ]
         },
         {
-          title: 'Báo giá bằng tay chậm và dễ lệch',
-          desc: 'Giá phụ thuộc kích thước ba chiều, số lượng và gia công sau in. Tính nhẩm hay tra bảng đều chậm, mỗi người ra một con số.'
+          heading: 'Kiến trúc luồng đặt hàng trên 11 trang',
+          lead: 'Trên Figma, tôi tách hành trình trên web thành hai lối đi song song tùy theo mức độ sẵn sàng của người mua, thay vì dồn tất cả vào một biểu mẫu kỹ thuật.',
+          flow: [
+            { step: 'BƯỚC 01', title: 'Chọn theo món bán', desc: 'Xem danh mục hộp có sẵn chia theo thực phẩm, mỹ phẩm, quà Tết.' },
+            { step: 'BƯỚC 02', title: 'So bảng giá Set 100', desc: 'Đặt 3 gói bao bì cạnh nhau, công khai mức nhận in từ 100 hộp.' },
+            { step: 'BƯỚC 03', title: 'Nhắn tự do cho Bot', desc: 'Gõ món cần đựng hoặc kích thước, bot tự quy ra khổ giấy và trả giá.' },
+            { step: 'BƯỚC 04', title: 'Chốt maket với xưởng', desc: 'Chuyển toàn bộ quy cách vừa tính sang kỹ thuật viên để dựng khuôn.' }
+          ],
+          ia: {
+            label: 'Sơ đồ 11 trang trên hệ thống web GÓI',
+            items: ['Trang chủ', 'Mẫu hộp có sẵn', 'Bảng giá Set 100', 'Thiết kế riêng', 'Quy trình sản xuất', 'Dịch vụ gia công', 'Tin tức ngành in', 'Về xưởng GÓI', 'Liên hệ & Nhận mẫu', 'Chính sách bảo hành', 'Quản trị đơn']
+          }
         },
         {
-          title: 'Ảnh sản phẩm kém',
-          desc: 'Ảnh chụp điện thoại thiếu sáng không cho thấy đường cấn bế và bề mặt giấy.'
+          heading: 'Design system lấy từ thanh kiểm màu của nhà in',
+          lead: 'Tôi đưa chính dải thanh kiểm màu CMYK và nhũ vàng ép kim trên tờ in offset vào hệ biến màu trên Figma, kết hợp chữ có chân Lora cho tiêu đề thương hiệu, Inter cho nội dung và JetBrains Mono cho thông số kích thước, đơn giá. Sau đó tôi tự viết script tools/figma2html.mjs để sinh tự động các lớp CSS từ file thiết kế, giữ giao diện code khớp với Figma.',
+          swatches: [
+            { color: '#121212', name: 'Ink Strong (K)', hex: '#121212', role: 'Mực đen chủ đạo, chữ chính & nút hành động' },
+            { color: '#A67C2E', name: 'Gold Foil', hex: '#A67C2E', role: 'Nhấn chi tiết nhũ ép kim & dòng hộp cao cấp' },
+            { color: '#F7F7F7', name: 'Paper Light', hex: '#F7F7F7', role: 'Nền giấy sáng làm nổi ảnh chụp vật liệu hộp' },
+            { color: 'linear-gradient(90deg, #00A0E9 0 33%, #E4007F 33% 66%, #FFF100 66% 100%)', name: 'Dải kiểm màu CMY', hex: '#00A0E9 · #E4007F · #FFF100', role: 'Dấu nhận diện ngành in ở thanh đầu thẻ' }
+          ],
+          compare: {
+            beforeLabel: 'Cách đặt hộp truyền thống',
+            beforeItems: [
+              'Bắt khách tự khai định lượng GSM, loại sóng carton và kiểu cán màng dù chưa cầm mẫu giấy bao giờ.',
+              'Giấu giá và giấu mức nhận in tối thiểu, khách hỏi xong mới biết vượt ngân sách.',
+              'Nhân viên ngồi gõ Excel tính tay từng kích thước hộp, phản hồi chậm và dễ lệch giá giữa các ca.'
+            ],
+            afterLabel: 'Trải nghiệm mới trên GÓI',
+            afterItems: [
+              'Chọn bằng ảnh chụp cận gân giấy, vết ép kim và món đồ đựng thật bên trong.',
+              'Công khai 3 gói "Set 100" ngay đầu trang bảng giá để chủ shop nhỏ yên tâm đặt thử từ 100 hộp.',
+              'Bot đọc tin nhắn tự do qua Gemini API, tự tính khổ trải giấy, hao hụt và trả giá theo mốc số lượng (đã thử trên 1.400 đơn mẫu).'
+            ]
+          }
         },
         {
-          title: 'Vào web không biết bắt đầu từ đâu',
-          desc: 'Chọn kiểu hộp trước, chọn ngành hàng trước, hay gửi kích thước trước?'
+          heading: 'Ảnh chụp danh mục bao bì',
+          wide: true,
+          gallery: [
+            { title: 'Ảnh sản phẩm chụp cho hệ thống danh mục web', images: [['media/goi-1.jpg', 'Hộp giấy kraft cửa sổ mica in họa tiết Đông Hồ'], ['media/goi-2.jpg', 'Hộp cứng âm dương ép kim kèm khay nhung định hình']] }
+          ]
+        },
+        {
+          heading: 'Quy mô hệ thống',
+          metrics: [
+            { num: '11 trang', label: 'từ trang chủ, mẫu hộp, bảng giá Set 100, quy trình tới trang quản trị.' },
+            { num: '1.400 đơn', label: 'mẫu dùng để thử cách tính khổ giấy của bot.' },
+            { num: 'Vài giây', label: 'để khách nhận báo giá sơ bộ theo mốc số lượng ngay trên khung chat.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Cho khách chọn hộp bằng hình',
-          desc: 'Danh mục hộp dùng ảnh chụp studio và mockup, chia theo ngành hàng: mỹ phẩm, đồ ăn uống, quà tặng.'
-        },
-        {
-          title: 'Design system và website 11 trang',
-          desc: 'Tôi dựng bộ token màu, lưới 12 cột và các thẻ sản phẩm dùng lại được trên Figma, rồi tự code cả 11 trang cho máy tính lẫn điện thoại.'
-        },
-        {
-          title: 'Bot báo giá',
-          desc: 'Bot viết bằng Python và Gemini API. Nó đọc tin nhắn viết tự do của khách, quy ra khổ trải giấy, tính số con trên tờ in, hao hụt và gia công, rồi trả giá theo từng mốc số lượng.'
-        },
-        {
-          title: 'Đối chiếu với đơn thật',
-          desc: 'Tôi chạy bot trên 1.400 đơn mẫu của xưởng để sửa các trường hợp khó, như hộp quá khổ phải ghép bài in hay đơn số lượng ít.'
-        }
-      ],
-      results: [
-        { num: '11 trang', label: 'website, từ trang chủ, danh mục đến luồng đặt hàng.' },
-        { num: '1.400 đơn', label: 'mẫu đã dùng để đối chiếu giá bot tính ra.' },
-        { num: 'Vài giây', label: 'để có báo giá sơ bộ, thay vì chờ người tính.' }
       ]
     },
     radar: {
-      kicker: 'Case study · Sản phẩm tự làm',
+      kicker: 'Thiết kế sản phẩm · Web tìm nhà đất',
       title: 'NhaDat Radar',
-      subtitle: 'Trang tìm nhà đất gom tin từ nhiều nguồn, lọc trùng, đưa lên bản đồ, kèm chatbot trả lời bằng tiếng Việt.',
+      subtitle: 'Trang tìm nhà đất gom tin từ 9 nguồn, gộp tin trùng, đặt lên bản đồ và có sẵn công cụ tính tiền vay. Thiết kế cho điện thoại trước trên Figma, rồi dựng bằng Next.js.',
       year: '2025',
-      role: 'Thiết kế và code toàn bộ',
-      scope: 'Luồng người dùng, design system, prototype mobile, giao diện bản đồ, code full-stack',
+      role: 'Làm một mình: thiết kế sản phẩm và dựng web',
+      scope: 'Luồng người dùng, design system, prototype 375px, bản đồ tương tác, pipeline dữ liệu',
       tools: 'Figma · Next.js 15 · TypeScript · Supabase (PostGIS, pgvector) · Playwright · Gemini',
       cover: 'media/shot-nhadat-radar.jpg',
       liveUrl: 'https://nhadatradar.com',
       liveLabel: 'Mở nhadatradar.com ↗',
       repoUrl: 'https://github.com/quang507/NhaDat-Radar',
       figmaUrl: 'https://www.figma.com/design/ovoxnSrm4hFhFnfjiI5UTA/Nhadatradar.com',
-      context: 'Cùng một căn nhà có thể được nhiều môi giới đăng lại trên nhiều trang, mỗi nơi một giá và một diện tích. Người mua mất rất nhiều thời gian lọc tin mà vẫn không biết mặt bằng giá thật của khu vực.',
-      problems: [
+      sections: [
         {
-          title: 'Tin trùng',
-          desc: 'Một căn bị đăng lại trên 5, 6 trang với tiêu đề khác nhau, làm loãng kết quả tìm kiếm.'
+          heading: 'Người tìm nhà vướng ở đâu',
+          lead: 'Người tìm nhà ở Việt Nam thường phải mở cùng lúc nhiều trang rao vặt. Cùng một căn nhà bị 5, 6 môi giới đăng lại với tiêu đề, diện tích và mức giá khác nhau; danh sách tin dạng thẻ rời rạc lại giấu mất vị trí thực tế của căn nhà so với mặt bằng giá khu vực.',
+          cards: [
+            {
+              title: 'Tin đăng trùng lặp làm nhiễu kết quả',
+              desc: 'Người xem lướt qua hàng chục thẻ tin nhưng thực chất chỉ xoay quanh vài căn cũ được đăng lại với ảnh và chữ khác.'
+            },
+            {
+              title: 'Thiếu bối cảnh không gian trên bản đồ',
+              desc: 'Đọc thẻ tin dạng chữ không biết căn nhà cách trục đường lớn bao xa và đắt hay rẻ hơn các căn lân cận trong cùng phường.'
+            },
+            {
+              title: 'Bộ lọc nhiều cấp cồng kềnh trên điện thoại',
+              desc: 'Nhu cầu thực tế thường là một câu gộp như "nhà gần trường ở Quận 8, dưới 9 tỷ, hẻm ô tô", phải bấm qua nhiều tầng dropdown rất mất công.'
+            },
+            {
+              title: 'Thiếu công cụ kiểm chứng tài chính tại chỗ',
+              desc: 'Xem tin xong người mua vẫn phải tự mở bảng tính ngoài để nhẩm tiền trả góp hàng tháng hoặc đắn đo nên mua hay tiếp tục thuê.'
+            }
+          ]
         },
         {
-          title: 'Không thấy vị trí',
-          desc: 'Danh sách dạng thẻ không cho biết căn nhà nằm ở đâu, cách đường chính bao xa, các căn quanh đó giá bao nhiêu.'
+          heading: 'Luồng của người mua trên điện thoại (375px)',
+          flow: [
+            { step: '01 · TÌM KIẾM', title: 'Hỏi tự nhiên & Bản đồ', desc: 'Gõ câu tiếng Việt hoặc khoanh vùng trực tiếp trên bản đồ PostGIS.' },
+            { step: '02 · LƯU TRỮ', title: 'Lưu tin không cần tài khoản', desc: 'Thả tim lưu vào máy ngay, chỉ đồng bộ tài khoản khi khách muốn nhận email báo tin mới.' },
+            { step: '03 · ĐỐI CHIẾU', title: 'So giá & Tính dòng tiền', desc: 'Xem định giá AI, biểu đồ giá quận, so sánh tỷ suất thuê hay mua và lãi vay.' },
+            { step: '04 · LIÊN HỆ', title: 'Nhắn Zalo kèm mã căn', desc: 'Thanh Gọi và Zalo ghim đáy màn hình 44px, tự điền sẵn mã tin để hỏi ngay.' }
+          ]
         },
         {
-          title: 'Bộ lọc cứng',
-          desc: 'Nhu cầu thật thường là một câu dài, kiểu “nhà gần trường ở Quận 8, dưới 9 tỷ, có chỗ đậu ô tô”. Bộ lọc dropdown bắt bấm quá nhiều bước.'
+          heading: 'Các quyết định thiết kế và bộ màu',
+          swatches: [
+            { color: '#10B981', name: 'Emerald 500', hex: '#10B981', role: 'Nút liên hệ chính, huy hiệu tin đã xác thực' },
+            { color: '#0F172A', name: 'Slate 900', hex: '#0F172A', role: 'Nền chế độ tối & chữ tiêu đề độ tương phản cao' },
+            { color: '#F8FAFC', name: 'Slate 50', hex: '#F8FAFC', role: 'Bề mặt thẻ sáng trên lưới 4pt, bo góc 2–4px' },
+            { color: '#F59E0B', name: 'Amber Signal', hex: '#F59E0B', role: 'Nhãn cảnh báo tin rao có dấu hiệu giá ảo' }
+          ],
+          cards: [
+            {
+              title: 'Gỡ rào cản đăng nhập ở bước Lưu tin yêu thích',
+              desc: 'Thay vì bật popup ép đăng ký tài khoản ngay lần đầu khách bấm nút Yêu thích, tôi lưu tạm danh sách vào localStorage và tự đồng bộ lên cơ sở dữ liệu khi họ chủ động đăng nhập sau đó.'
+            },
+            {
+              title: 'Tách hai luồng liên hệ theo nguồn tin',
+              desc: 'Trên Figma tôi tách rõ: tin ký gửi trực tiếp cho Radar thì nút Zalo chép sẵn mã căn để đầu mối trực tra cứu ngay; tin gom tự động từ nguồn ngoài thì dẫn minh bạch về bài gốc.'
+            },
+            {
+              title: 'Đặt bộ công cụ tài chính vào cùng mạch xem tin',
+              desc: 'Bốn trang Định giá AI, Thống kê bản đồ giá theo quận, So sánh Thuê hay Mua và Máy tính lãi vay dư nợ giảm dần dùng trực tiếp dữ liệu thật đang có trên sàn.'
+            },
+            {
+              title: 'Tự động chuẩn hóa và gắn cờ tin giá ảo 2 lần mỗi ngày',
+              desc: 'Crawler quét dữ liệu định kỳ lúc 9 giờ và 15 giờ, dùng Gemini tách giá/m² từ văn bản tự do, gộp các bài đăng trùng một căn nhà và đánh dấu những tin lệch xa mặt bằng khu vực.'
+            }
+          ]
         },
         {
-          title: 'Tư vấn viên bị ngắt mạch khi trình chiếu',
-          desc: 'Đang nói chuyện với khách mà phải cầm chuột tìm slide mặt bằng hay bảng dòng tiền.'
+          heading: 'Giao diện và sơ đồ luồng dữ liệu',
+          wide: true,
+          gallery: [
+            { title: 'Màn hình trang chủ và kiến trúc xử lý tin đa nguồn', images: [['media/shot-nhadat-radar.jpg', 'Giao diện trang chủ NhaDat Radar'], ['media/thumb/radar-diagram.jpg', 'Sơ đồ luồng cào tin, chuẩn hóa AI và hiển thị web']] }
+          ]
+        },
+        {
+          heading: 'Số liệu đang chạy',
+          metrics: [
+            { num: '22.735 tin', label: 'ở 116 quận huyện đã qua bước lọc trùng, chuẩn hóa và gắn tọa độ bản đồ.' },
+            { num: '19.800', label: 'lượt hiển thị tự nhiên trên Google từ 20/8 đến 18/11/2026 (Search Console).' },
+            { num: '190', label: 'lượt nhấp từ tìm kiếm Google trong 3 tháng đầu, vị trí trung bình 17,5.' }
+          ]
         }
-      ],
-      steps: [
+      ]
+    },
+    chatbot: {
+      kicker: 'Thiết kế hội thoại · Màn hình nhà mẫu',
+      title: 'Chatbot Nhã Đạt và màn hình tự lật slide',
+      subtitle: 'Chatbot trên web chỉ trả lời từ dữ liệu đã duyệt của dự án, và màn hình TV 75 inch ở nhà mẫu tự đổi slide theo lời tư vấn viên.',
+      year: '2025 – 2026',
+      role: 'Làm một mình: thiết kế luồng tương tác và dựng sản phẩm',
+      scope: 'Thiết kế hội thoại, RAG dữ liệu dự án, giao diện trình chiếu rảnh tay, màn hình điều phối cho sale',
+      tools: 'Next.js 14 · TypeScript · Gemini · Deepgram · Bun + ElysiaJS · WebSocket',
+      cover: 'media/shot-nha-dat-chatbot.jpg',
+      liveUrl: 'https://nha-dat-chatbot.vercel.app',
+      liveLabel: 'Dùng thử chatbot ↗',
+      repoUrl: 'https://github.com/quang507/NhaDat-chatbot',
+      sections: [
         {
-          title: 'Vẽ luồng từ tìm phòng tới chốt lịch xem',
-          desc: 'Trên Figma tôi chia hai loại tin. Tin do Radar giữ thì Radar là đầu mối: nút Zalo chép sẵn câu nhắn kèm mã phòng, người trực tra mã là biết khách hỏi căn nào. Tin gom từ web thì dẫn về bài gốc, số điện thoại chỉ hiện sau khi đăng nhập.'
+          heading: 'Hai tình huống dùng ở Nhã Đạt',
+          lead: 'Hệ thống này phục vụ hai tình huống hoàn toàn khác nhau của dự án Ny\'ah Phú Định: một là khách tự tra giá, pháp lý, đường đi trên website vào buổi tối khi không có sale trực; hai là buổi tiếp khách trực tiếp bên sa bàn ở nhà mẫu với màn hình TV 75 inch đặt dọc.',
+          callout: 'Khi đứng tư vấn trực tiếp trước sa bàn, việc sale phải quay lưng lại cầm chuột hay bấm remote tìm slide mặt bằng làm cuộc trò chuyện bị ngắt quãng.'
         },
         {
-          title: 'Thiết kế cho điện thoại trước',
-          desc: 'Prototype 9 màn ở khổ 375px, từ trang chủ, bộ lọc, chi tiết tin tới đăng nhập. Nút Gọi và Zalo luôn nằm ở đáy màn hình, vùng chạm tối thiểu 44px.'
+          heading: 'Ở nhà mẫu: một màn cho khách, một màn cho sale',
+          lead: 'Để TV tự chuyển đúng hình mặt bằng hay chính sách thanh toán theo câu chuyện mà không làm lộ các dòng chữ kỹ thuật lên màn hình khách đang nhìn, tôi tách thành hai màn hình riêng.',
+          flow: [
+            { step: '01 · NGHE', title: 'Bắt giọng tiếng Việt 3 tầng', desc: 'Deepgram Nova có tăng cường từ khóa tên dự án, tự chuyển sang Gemini và Whisper nếu nghẽn.' },
+            { step: '02 · PHA 1 (~14MS)', title: 'Bật slide tĩnh tức thì', desc: 'Khớp từ khóa chủ đề qua máy trạng thái TypeScript để đổi hình ngay không chờ LLM.' },
+            { step: '03 · PHA 2', title: 'Tinh chỉnh theo ngữ cảnh', desc: 'Mô hình ngôn ngữ đọc sâu ý câu hỏi để bổ sung chi tiết lên slide kèm bộ nhớ đệm.' },
+            { step: '04 · ĐIỀU PHỐI', title: 'Tab /sale & Điện thoại', desc: 'Sale nhìn màn phụ biết TV vừa nghe câu gì, chủ động khóa slide hoặc chọn nhanh chủ đề tiếp theo.' }
+          ],
+          ia: {
+            label: '6 phân hệ giao diện trong cùng một mã nguồn',
+            items: ['/ (Khung chat chính)', '/embed (Widget nhúng WordPress)', '/slide (Màn TV 75" khách xem)', '/sale (Tab theo dõi ngầm cho Sale)', '/companion (Điều khiển từ điện thoại)', '/admin (Quản trị tài liệu & Reindex)']
+          }
         },
         {
-          title: 'Bộ token và component',
-          desc: 'Màu Emerald và Slate có cả chế độ sáng và tối, chữ Inter, lưới 4pt, bo góc 2–4px. Component bọc lại từ bộ ZEN Kaiz.'
+          heading: 'Giữ cho AI không trả lời bịa',
+          cards: [
+            {
+              title: 'Khóa số liệu vào bảng mã căn và bộ hỏi đáp chuẩn',
+              desc: 'Với tài sản tiền tỷ, AI trả lời sai diện tích hay chiết khấu là mất khách. Khi khách hỏi đích danh "căn 3" hay "lô 05", hệ thống tra thẳng bảng mã căn để trả đúng diện tích, giá và tình trạng bán; các câu hỏi chung chỉ rút từ tài liệu đã duyệt qua chỉ mục gemini-embedding-001.'
+            },
+            {
+              title: 'Chuyển câu hỏi đường đi sang Google Maps thật',
+              desc: 'Mô hình ngôn ngữ hay đoán sai số phút di chuyển. Mọi câu hỏi về lộ trình tới nhà mẫu đều được điều hướng sang Google Maps Directions API để trả đúng số km và thời gian thực tế.'
+            },
+            {
+              title: 'Màn của khách sạch, sale điều khiển ở màn phụ',
+              desc: 'Tab theo dõi /sale nối với tab TV /slide qua BroadcastChannel ngay trong trình duyệt. Tư vấn viên thấy rõ câu vừa nói được chấm bao nhiêu điểm, trúng từ khóa nào và có dãy nút gợi ý chủ đề chưa chiếu mà không đè bất kỳ bảng điều khiển nào lên TV của khách.'
+            },
+            {
+              title: 'Bắt lead tự nhiên trong mạch chat và chạy bền trên mạng LAN',
+              desc: 'Khi khách gõ số điện thoại vào khung chat, hệ thống tự ghi nhận phiên hỏi đáp và gửi thông báo ngay về Telegram đội kinh doanh. Ở nhà mẫu, máy mini-PC chạy Bun và ElysiaJS giúp lật slide mượt ngay cả khi đường truyền internet bên ngoài chập chờn.'
+            }
+          ]
         },
         {
-          title: 'Đặt chỉ số để đo',
-          desc: 'Ba sự kiện được ghi lại: xem tin, gọi, nhắn Zalo. Mục tiêu đặt ra là ít nhất 6% lượt xem tin thành liên hệ.'
-        },
-        {
-          title: 'Gom tin, lọc trùng, đưa lên bản đồ',
-          desc: 'Playwright quét 9 nguồn tin, 2 lần mỗi ngày. Gemini tách từng tin thành giá trên m², diện tích, pháp lý, tọa độ; tin trùng và tin có dấu hiệu giá ảo bị loại. Hơn 22.700 tin ở 116 quận huyện hiện trên bản đồ PostGIS.'
-        },
-        {
-          title: 'Chatbot và trình chiếu bằng giọng nói',
-          desc: 'Câu trả lời về giá, tiến độ thanh toán và chiết khấu đều lấy từ cơ sở dữ liệu (pgvector) và có dẫn nguồn. Khi tư vấn viên nói “mặt bằng tầng trệt” hay “chính sách ngân hàng”, màn hình tự chuyển sang đúng slide.'
+          heading: 'Thông số hệ thống',
+          metrics: [
+            { num: '~14 ms', label: 'độ trễ bật slide tĩnh ở Pha 1 qua máy chủ mạng LAN tại nhà mẫu.' },
+            { num: '6 giao diện', label: 'khung chat chính, widget nhúng WordPress, TV nhà mẫu, tab theo dõi, điện thoại điều khiển và trang quản trị.' },
+            { num: '3 tầng STT', label: 'nhận diện giọng nói tiếng Việt tự động chuyển đổi dự phòng.' }
+          ]
         }
-      ],
-      results: [
-        { num: '22.735 tin', label: 'từ 9 nguồn, ở 116 quận huyện, đã lọc trùng và có vị trí trên bản đồ.' },
-        { num: '19.800', label: 'lượt hiển thị trên Google trong 3 tháng, từ 20/8 đến 18/11/2026 (Search Console).' },
-        { num: '190', label: 'lượt nhấp từ Google trong cùng 3 tháng, vị trí trung bình 17,5.' }
       ]
     },
     nyahprint: {
-      kicker: 'Case study · Ấn phẩm bất động sản',
+      kicker: 'Hệ thống ấn phẩm thương hiệu · Bất động sản',
       title: 'Ny\'ah Phú Định: bộ ấn phẩm bán hàng',
-      subtitle: 'Sale kit, datasheet mẫu nhà, biển bảng và bài đăng cho một khu nhà phố compound ở Quận 8.',
+      subtitle: 'Từ một câu định vị, tôi làm sale kit, datasheet mẫu nhà, biển bảng ở công trường và bài fanpage trong 18 tháng.',
       year: '2025 – nay',
-      role: 'Lead Visual',
-      scope: 'Thông điệp hình ảnh, tài liệu bán hàng, file in và thi công, bài đăng mạng xã hội',
+      role: 'Phụ trách hình ảnh dự án tại Nhã Đạt',
+      scope: 'Định hướng thị giác, thiết kế tài liệu kinh doanh, bình file in thi công, nội dung hình ảnh fanpage',
       tools: 'Illustrator · Photoshop · InDesign',
       cover: 'media/npd/cover.jpg',
       liveUrl: 'https://www.facebook.com/nhaphonyah2016',
       liveLabel: 'Fanpage dự án ↗',
-      problemHeading: 'Việc cần làm',
-      context: 'Ny\'ah Phú Định là khu nhà phố compound 50 căn ở Quận 8, với các mẫu nhà Fusion, Opus và Cosmo. Tôi phụ trách phần hình ảnh: tài liệu cho đội kinh doanh, biển bảng cho nhà mẫu và công trường, bài đăng cho fanpage.',
-      problems: [
+      sections: [
         {
-          title: 'Tài liệu để sale cầm đi gặp khách',
-          desc: 'Vị trí, mẫu nhà, mặt bằng phải nằm gọn trong vài trang.'
+          heading: 'Một câu định vị dùng cho mọi ấn phẩm',
+          lead: 'Ny\'ah Phú Định là khu nhà phố compound 50 căn tại Quận 8 với ba dòng sản phẩm Fusion, Opus và Cosmo. Thay vì mỗi đợt mở bán vẽ một kiểu rời rạc, tôi dựng cụm chữ chủ đạo "Sống đẹp hơn chung cư, sinh lời hơn thổ cư" thành một khối đồ họa gốc rồi co giãn tỷ lệ cho mọi vật liệu từ tờ gấp cầm tay đến hàng rào tôn dài ngoài công trường.',
+          cards: [
+            {
+              title: 'Sale kit mở đầu bằng đúng một con số',
+              desc: 'Trang vị trí chỉ nhấn mạnh "18 phút đến Quận 1" để định vị khoảng cách, sau đó đặt ba dòng nhà cạnh nhau trên cùng một mặt trang giúp khách so sánh ngay khi nghe tư vấn.'
+            },
+            {
+              title: 'Datasheet phân biệt mẫu nhà bằng mã màu',
+              desc: 'Cả 5 tờ thông số kỹ thuật giữ chung một lưới bố cục gồm mặt cắt đứng, diện tích từng phòng, mặt bằng tầng và vị trí lô đất. Mỗi mẫu mang một màu nền riêng để sale rút đúng tờ ngay trên bàn tiếp khách.'
+            },
+            {
+              title: 'File in dựng chuẩn theo kích thước khung thực địa',
+              desc: 'Từ bạt hàng rào công trường, cờ phướn, bảng tên từng phòng nhà mẫu cho đến khung tranh 77,5 × 155 cm đều được đo thực tế tại chỗ lắp trước khi xuất file in.'
+            },
+            {
+              title: 'Nhịp bài đăng fanpage xoay quanh công năng ở thật',
+              desc: 'Mỗi bài chỉ nói về một chi tiết của căn nhà như garage đỗ xe, sân thượng, góc tường bo tròn hay khu giặt sấy. Các dịp lễ đổi chất liệu minh họa nhưng giữ nguyên trục đặt logo và chữ.'
+            }
+          ]
         },
         {
-          title: 'Biển bảng cho nhà mẫu và công trường',
-          desc: 'Mỗi vị trí lắp một kích thước, in sai là phải làm lại.'
+          heading: 'Thư viện ấn phẩm thực tế',
+          wide: true,
+          gallery: [
+            { title: 'Thông điệp chủ đạo', images: [['media/npd/typo.jpg', 'Khối chữ thông điệp'], ['media/npd/standee-compound.jpg', 'Standee'], ['media/npd/standee-cong.jpg', 'Standee cổng'], ['media/npd/backdrop-1.jpg', 'Bảng "Sống đẹp hơn chung cư"'], ['media/npd/backdrop-2.jpg', 'Bảng "Sinh lời hơn thổ cư"']] },
+            { title: 'Sale kit', images: [['media/npd/salekit-1.jpg', 'Sale kit, bìa'], ['media/npd/salekit-2.jpg', 'Sale kit, vị trí'], ['media/npd/salekit-4.jpg', 'Sale kit, kết nối'], ['media/npd/salekit-5.jpg', 'Sale kit, ba mẫu nhà']] },
+            { title: 'Leaflet', images: [['media/npd/leaflet-1.jpg', 'Leaflet, mặt 1'], ['media/npd/leaflet-2.jpg', 'Leaflet, mặt 2']] },
+            { title: 'Datasheet mẫu Cosmo Gen 2', images: [['media/npd/ds-1.jpg', 'Datasheet, bìa'], ['media/npd/ds-3.jpg', 'Mặt cắt và diện tích'], ['media/npd/ds-4.jpg', 'Mặt bằng từng tầng'], ['media/npd/ds-2.jpg', 'Vị trí trên sơ đồ phân lô']] },
+            { title: 'In ấn và thi công tại nhà mẫu & công trường', images: [['media/npd/hangrao.jpg', 'Hàng rào công trường'], ['media/npd/khung-cosmo.jpg', 'Khung tranh 77,5 × 155 cm'], ['media/npd/co-phuon.jpg', 'Cờ phướn'], ['media/npd/standee-bangiao.jpg', 'Standee lễ bàn giao'], ['media/npd/standee-opus.jpg', 'Standee mẫu Opus'], ['media/npd/khung-ngang.jpg', 'Khung ngang 108,5 × 30 cm'], ['media/npd/bang-ten.jpg', 'Bảng tên phòng']] },
+            { title: 'Chuỗi bài đăng công năng kiến trúc', images: [['media/npd/post-santhuong.jpg', 'Sân thượng'], ['media/npd/post-bogoc.jpg', 'Góc bo tròn'], ['media/npd/post-garage-2.jpg', 'Garage'], ['media/npd/post-garage-1.jpg', 'Garage'], ['media/npd/6-dac-quyen.jpg', 'Sáu đặc điểm của nhà'], ['media/npd/post-master.jpg', 'Master suite'], ['media/npd/post-giatsay.jpg', 'Giặt sấy tại bếp'], ['media/npd/post-bep.jpg', 'Bếp'], ['media/npd/post-showroom.jpg', 'Showroom tại nhà']] },
+            { title: 'Biến tấu theo dịp lễ', images: [['media/npd/le-2010.jpg', '20/10'], ['media/npd/le-halloween.jpg', 'Halloween'], ['media/npd/le-trungthu.jpg', 'Trung thu'], ['media/npd/le-giangsinh.jpg', 'Giáng sinh']] }
+          ]
         },
         {
-          title: 'Bài đăng đều cho fanpage',
-          desc: 'Mỗi bài nói một tính năng của nhà, vẫn phải nhận ra cùng một dự án.'
+          heading: 'Khối lượng triển khai',
+          metrics: [
+            { num: '1 hệ nhận diện', label: 'dùng chung từ tài liệu cầm tay, biển bảng công trường tới mạng xã hội.' },
+            { num: '5 bộ datasheet', label: 'chuẩn hóa cùng một khung lưới thông số và hệ mã màu mẫu nhà.' },
+            { num: '18 tháng', label: 'duy trì hình ảnh liên tục trên fanpage dự án từ 4/2025 tới 10/2026.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Một câu thông điệp, dùng xuyên suốt',
-          desc: '“Sống đẹp hơn chung cư, sinh lời hơn thổ cư” được dựng thành một khối chữ, rồi dùng lại trên standee, hàng rào và backdrop.'
-        },
-        {
-          title: 'Sale kit mở bằng một con số',
-          desc: 'Trang vị trí chỉ có một ý: 18 phút đến Quận 1. Phần còn lại là ba mẫu nhà đặt cạnh nhau để so.'
-        },
-        {
-          title: 'Mỗi mẫu nhà một datasheet',
-          desc: 'Cùng một bố cục: mặt cắt, diện tích từng phòng, mặt bằng từng tầng, vị trí trên sơ đồ phân lô. Mỗi mẫu một màu, nhìn màu là biết đang xem mẫu nào.'
-        },
-        {
-          title: 'File in theo kích thước lắp đặt',
-          desc: 'Hàng rào công trường, khung tranh nhà mẫu, cờ phướn, bảng tên phòng. Mỗi file dựng đúng kích thước của chỗ lắp.'
-        },
-        {
-          title: 'Bài đăng theo tính năng của nhà',
-          desc: 'Mỗi bài một ý: sân thượng, garage, bếp, góc bo tròn. Dịp lễ thì đổi phong cách nhưng giữ logo và cách đặt chữ.'
-        }
-      ],
-      gallery: [
-        { title: 'Thông điệp', images: [['media/npd/typo.jpg', 'Khối chữ thông điệp'], ['media/npd/standee-compound.jpg', 'Standee'], ['media/npd/standee-cong.jpg', 'Standee cổng'], ['media/npd/backdrop-1.jpg', 'Bảng “Sống đẹp hơn chung cư”'], ['media/npd/backdrop-2.jpg', 'Bảng “Sinh lời hơn thổ cư”']] },
-        { title: 'Sale kit', images: [['media/npd/salekit-1.jpg', 'Sale kit, bìa'], ['media/npd/salekit-2.jpg', 'Sale kit, vị trí'], ['media/npd/salekit-4.jpg', 'Sale kit, kết nối'], ['media/npd/salekit-5.jpg', 'Sale kit, ba mẫu nhà']] },
-        { title: 'Leaflet', images: [['media/npd/leaflet-1.jpg', 'Leaflet, mặt 1'], ['media/npd/leaflet-2.jpg', 'Leaflet, mặt 2']] },
-        { title: 'Datasheet mẫu Cosmo Gen 2', images: [['media/npd/ds-1.jpg', 'Datasheet, bìa'], ['media/npd/ds-3.jpg', 'Mặt cắt và diện tích'], ['media/npd/ds-4.jpg', 'Mặt bằng từng tầng'], ['media/npd/ds-2.jpg', 'Vị trí trên sơ đồ phân lô']] },
-        { title: 'In ấn và thi công', images: [['media/npd/hangrao.jpg', 'Hàng rào công trường'], ['media/npd/khung-cosmo.jpg', 'Khung tranh 77,5 × 155 cm'], ['media/npd/co-phuon.jpg', 'Cờ phướn'], ['media/npd/standee-bangiao.jpg', 'Standee lễ bàn giao'], ['media/npd/standee-opus.jpg', 'Standee mẫu Opus'], ['media/npd/khung-ngang.jpg', 'Khung ngang 108,5 × 30 cm'], ['media/npd/bang-ten.jpg', 'Bảng tên phòng']] },
-        { title: 'Bài đăng', images: [['media/npd/post-santhuong.jpg', 'Sân thượng'], ['media/npd/post-bogoc.jpg', 'Góc bo tròn'], ['media/npd/post-garage-2.jpg', 'Garage'], ['media/npd/post-garage-1.jpg', 'Garage'], ['media/npd/6-dac-quyen.jpg', 'Sáu đặc điểm của nhà'], ['media/npd/post-master.jpg', 'Master suite'], ['media/npd/post-giatsay.jpg', 'Giặt sấy tại bếp'], ['media/npd/post-bep.jpg', 'Bếp'], ['media/npd/post-showroom.jpg', 'Showroom tại nhà']] },
-        { title: 'Dịp lễ', images: [['media/npd/le-2010.jpg', '20/10'], ['media/npd/le-halloween.jpg', 'Halloween'], ['media/npd/le-trungthu.jpg', 'Trung thu'], ['media/npd/le-giangsinh.jpg', 'Giáng sinh']] }
-      ],
-      results: [
-        { num: '1 thông điệp', label: 'đi từ khối chữ ra standee, hàng rào và backdrop.' },
-        { num: '5 datasheet', label: 'cho các mẫu nhà, cùng một bố cục.' },
-        { num: '18 tháng', label: 'đăng bài đều trên fanpage, từ 4/2025 tới 10/2026.' }
       ]
     },
     lincoln: {
-      kicker: 'Case study · Bài test tuyển dụng · Video 3D',
+      kicker: 'Video 3D · Bài test tuyển dụng',
       title: 'Lancaster Lincoln: 15 giây cho căn A.09.03',
-      subtitle: 'Clip đi từ mặt bằng tầng tới một căn hộ 3D có vật liệu, bóng đổ, diện tích và mã căn. Khối 3D dựng từ chính bản vẽ.',
+      subtitle: 'Dựng căn hộ 3D từ chính nét vẽ trong file PDF của đề bài, đặt ánh sáng theo hướng căn hộ và làm phần chữ trong Remotion.',
       year: '11/2026',
       role: 'Làm một mình',
-      scope: 'Đọc bản vẽ, dựng 3D, diễn hoạt, đặt chữ, âm thanh',
+      scope: 'Đối chiếu bản vẽ CAD/PDF, bóc nét vector, dựng 3D Blender, motion typography, âm thanh',
       tools: 'Blender · Remotion · Python',
       cover: 'media/ttg/poster.jpg',
       video: 'media/ttg/lincoln-a0903.mp4',
-      problemHeading: 'Đề bài',
-      context: 'Đề cho bản vẽ PDF mặt bằng tầng 9–18 tháp A và yêu cầu một clip tối đa 15 giây: đi từ mặt bằng tầng tới căn A.09.03, có 3D, bóng đổ, vật liệu, diện tích và mã căn.',
-      problems: [
+      sections: [
         {
-          title: 'Số liệu phải khớp bản vẽ',
-          desc: 'Người xem là người làm dự án, sai mã căn hay diện tích là thấy ngay. Email đề ghi 4 phòng ngủ, bản vẽ ghi 3, tôi dựng theo bản vẽ và ghi rõ chỗ lệch khi nộp.'
+          heading: 'Đề bài và chỗ lệch giữa email với bản vẽ',
+          lead: 'Đề bài gửi kèm file PDF mặt bằng tầng 9 đến 18 của tháp A, yêu cầu dựng một video tối đa 15 giây dẫn người xem từ tổng thể mặt bằng tầng vào chi tiết căn hộ A.09.03 với đầy đủ khối 3D, vật liệu, bóng đổ, mã căn và diện tích.',
+          callout: 'Khi rà kỹ hồ sơ trước khi dựng, tôi phát hiện email giao đề ghi căn 4 phòng ngủ nhưng bản vẽ kỹ thuật PDF lại thể hiện 3 phòng ngủ. Với sản phẩm bất động sản, bản vẽ kỹ thuật là gốc pháp lý nên tôi dựng chuẩn theo PDF và ghi chú rõ điểm chênh này trong thư nộp bài.'
         },
         {
-          title: 'Khối 3D phải đúng mặt bằng',
-          desc: 'Mấy bản thử đầu dùng 3D do AI sinh: tường lệch, vật liệu tự bịa. Tôi bỏ cách đó và dựng lại từ bản vẽ.'
+          heading: 'Nhịp dựng trong khung trần 15 giây',
+          flow: [
+            { step: '00S – 04S', title: 'Định vị trên mặt bằng tầng', desc: 'Mở toàn cảnh mặt bằng tầng 9-18 tháp A và khoanh sáng vị trí căn góc A.09.03.' },
+            { step: '04S – 10S', title: 'Mọc tường từ bản vẽ 2D', desc: 'Tách riêng mặt bằng căn, đẩy hệ tường và nội thất mọc thẳng từ nét vẽ 2D lên khối 3D.' },
+            { step: '10S – 15S', title: 'Ánh sáng & Thông số chốt', desc: 'Đổ nắng chiều theo đúng hướng Tây Nam - Tây Bắc của căn hộ, hiện mã căn và diện tích.' }
+          ]
+        },
+        {
+          heading: 'Lựa chọn kỹ thuật trong quá trình dựng',
+          cards: [
+            {
+              title: 'Loại bỏ phương án sinh 3D bằng AI, bóc thẳng nét vector từ PDF',
+              desc: 'Ở vài bản nháp đầu, tôi thử dùng công cụ AI dựng khối nhanh nhưng vách ngăn bị xô lệch và vật liệu tự bịa sai thực tế. Tôi bỏ hẳn hướng đó, viết script Python trích trực tiếp đường vector nét tường từ file PDF đưa vào Blender, nên tỷ lệ phòng khớp với bản vẽ.'
+            },
+            {
+              title: 'Chọn vật liệu và hướng nắng bám sát căn hộ thật',
+              desc: 'Đá travertine, sàn gỗ óc chó lát xương cá và hệ tủ xám be được chọn theo bảng vật liệu nhà mẫu của dòng dự án cùng chủ đầu tư. Nguồn sáng đặt ở góc nắng chiều vì hai mặt thoáng của căn A.09.03 mở về hướng Tây Nam và Tây Bắc.'
+            },
+            {
+              title: 'Tách lớp đồ họa chữ sang Remotion để kiểm soát độ sắc nét',
+              desc: 'Thay vì in chữ thẳng vào khung hình 3D, tôi xuất chuỗi hình từ Blender rồi làm chuyển động chữ Montserrat cho diện tích tim tường, diện tích thông thủy, la bàn hướng nhìn và lớp âm thanh CC0 bên trong Remotion.'
+            }
+          ]
+        },
+        {
+          heading: 'Các khung hình chuyển tiếp',
+          wide: true,
+          gallery: [
+            { title: 'Bốn mốc thị giác trong 15 giây', images: [['media/ttg/floorplan.jpg', 'Mặt bằng tầng 9–18, tháp A'], ['media/ttg/unit-plan.jpg', 'Tách mặt bằng căn góc A.09.03'], ['media/ttg/unit-3d.jpg', 'Chuyển tiếp từ nét vẽ 2D lên khối nội thất 3D'], ['media/ttg/poster.jpg', 'Khung kết: ánh sáng chiều, diện tích và hướng nhìn']] }
+          ]
+        },
+        {
+          heading: 'Thông số bản nộp',
+          metrics: [
+            { num: '15 giây', label: 'khớp đúng giới hạn thời lượng tối đa của đề bài.' },
+            { num: '119,3 m²', label: 'diện tích tim tường và 111,5 m² thông thủy hiển thị chuẩn theo bản vẽ.' },
+            { num: 'Từ PDF', label: 'hệ tường 3D dựng từ tọa độ nét vẽ của bản vẽ gốc, không dùng khối do AI sinh.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Lấy tường từ file PDF',
-          desc: 'Bản vẽ là file vector, nên một script Python đọc thẳng nét tường của căn A.09.03. Kích thước trong 3D vì vậy đúng như bản vẽ.'
-        },
-        {
-          title: 'Dựng căn hộ trong Blender',
-          desc: 'Tường, sàn, kính và nội thất dựng từ dữ liệu đó. Vật liệu theo nhà mẫu của dự án chị em: đá travertine, sàn gỗ óc chó xương cá, tủ sơn xám be. Nắng chiều, vì hai mặt thoáng của căn nhìn về Tây Nam và Tây Bắc.'
-        },
-        {
-          title: 'Mặt bằng mọc thành 3D',
-          desc: 'Clip mở bằng bản vẽ cả tầng, khoanh căn A.09.03, rồi cho mặt bằng căn dựng lên thành khối 3D có bóng đổ.'
-        },
-        {
-          title: 'Chữ và âm thanh',
-          desc: 'Mã căn, diện tích tim tường, diện tích thông thủy và hướng nhìn đặt bằng Montserrat, theo cách đặt chữ trong teaser của dự án. Ráp trong Remotion, tiếng động lấy từ thư viện CC0.'
-        }
-      ],
-      galleryHeading: 'Khung hình',
-      gallery: [
-        { title: 'Ba bước trong 15 giây', images: [['media/ttg/floorplan.jpg', 'Mặt bằng tầng 9–18, tháp A'], ['media/ttg/unit-plan.jpg', 'Mặt bằng căn A.09.03'], ['media/ttg/unit-3d.jpg', 'Mặt bằng dựng lên thành 3D'], ['media/ttg/poster.jpg', 'Khung cuối: diện tích và hướng nhìn']] }
-      ],
-      results: [
-        { num: '15 giây', label: 'từ mặt bằng tầng tới căn hộ 3D, đúng thời lượng đề cho.' },
-        { num: '119,3 m²', label: 'diện tích tim tường trên clip, lấy đúng số trên bản vẽ. Thông thủy 111,5 m².' },
-        { num: '0', label: 'khối 3D do AI sinh trong bản nộp. Hình khối lấy từ bản vẽ.' }
       ]
     },
     vslv: {
-      kicker: 'Case study · App học tập',
+      kicker: 'UX/UI và trợ năng · App học tập',
       title: 'VSLV, app học ngôn ngữ ký hiệu Việt Nam',
-      subtitle: 'Học ký hiệu tại nhà: xem mẫu, làm theo trước camera, máy chấm đúng sai ngay.',
+      subtitle: 'Thiết kế luồng tự luyện ký hiệu có phản hồi tức thì qua camera và tự code ứng dụng chạy hoàn toàn ngay trên trình duyệt.',
       year: '2026',
-      role: 'Lead nhóm 3 người: lên ý tưởng, dẫn phần thiết kế, tự code',
-      scope: 'Nghiên cứu người dùng, luồng học, design system, prototype, code web app',
+      role: 'Trưởng nhóm 3 người: ý tưởng, thiết kế UX/UI và dựng app',
+      scope: 'Nghiên cứu người học, thiết kế luồng & trợ năng, design system Figma, code Next.js & AI trên trình duyệt',
       tools: 'Figma · Next.js 14 · MediaPipe · TensorFlow.js · Capacitor',
       cover: 'media/vslv-flow.jpg',
       liveUrl: 'https://quang507.github.io/VSL/',
       liveLabel: 'Mở app trên web ↗',
       repoUrl: 'https://github.com/quang507/VSL',
       figmaUrl: 'https://www.figma.com/design/1MxaKSyYEyPMvSVKUTJ3IZ/?node-id=2-4',
-      context: 'Người thân, bạn bè, đồng nghiệp của người khiếm thính muốn học ngôn ngữ ký hiệu thường chỉ có video để xem. Ký hiệu lại khác nhau giữa Hà Nội, Hải Phòng và TP.HCM, và có ngữ pháp riêng chứ không phải dịch từng từ tiếng Việt.',
-      problems: [
+      sections: [
         {
-          title: 'Không có chỗ luyện',
-          desc: 'Xem video xong thì không có cách nào thực hành ngay trên máy.'
+          heading: 'Người học là ai và họ vướng ở đâu',
+          lead: 'Người tìm học ngôn ngữ ký hiệu phần lớn là cha mẹ, bạn bè hoặc đồng nghiệp của người khiếm thính. Tài liệu hiện có chủ yếu là các kho video quay sẵn: người học xem xong bắt chước theo trước gương nhưng không ai sửa cho biết bàn tay mình đang đặt sai góc hay sai nhịp chuyển động. Ngôn ngữ ký hiệu ở Việt Nam lại chia phương ngữ Hà Nội, Hải Phòng và TP.HCM với cấu trúc câu khác hẳn thứ tự từ tiếng Việt.',
+          callout: 'Rào cản tâm lý lớn nhất khi làm ứng dụng học qua webcam là quyền riêng tư: nhiều người ngại bật camera nếu nghĩ hình ảnh khuôn mặt và phòng riêng của họ bị gửi về máy chủ.'
         },
         {
-          title: 'Không biết mình sai ở đâu',
-          desc: 'Người học khó tự nhận ra lỗi về hình bàn tay, vị trí và chuyển động.'
+          heading: 'Luồng một buổi học 5 phút',
+          flow: [
+            { step: '01 · THIẾT LẬP', title: 'Chọn phương ngữ vùng', desc: 'Chọn bộ ký hiệu TP.HCM, Hà Nội, Hải Phòng hoặc toàn quốc và quỹ thời gian 5-10 phút.' },
+            { step: '02 · QUAN SÁT', title: 'Xem mẫu đa góc & tua chậm', desc: 'Xem video mẫu ở 3 góc quay, hỗ trợ giảm tốc độ để nhìn rõ khớp ngón tay.' },
+            { step: '03 · THỰC HÀNH', title: 'Khớp bóng mờ trước camera', desc: 'Đặt tay theo khung bóng mờ dẫn hướng, thanh độ khớp cập nhật theo thời gian thực (từ 80% là đạt).' },
+            { step: '04 · SỬA LỖI', title: 'Chỉ mũi tên đúng khớp lệch', desc: 'Báo cụ thể ngón hoặc hướng tay cần chỉnh; quá 3 lần chưa đạt thì cất vào mục ôn tập để không gây nản.' }
+          ]
         },
         {
-          title: 'Nội dung không theo vùng',
-          desc: 'Người học cần đúng ký hiệu của vùng mình sẽ dùng, và một lộ trình hợp với mục tiêu của mình.'
+          heading: 'Các quyết định thiết kế và phản hồi không cần âm thanh',
+          swatches: [
+            { color: '#16A34A', name: 'Khớp ≥ 80% (Đạt)', hex: '#16A34A', role: 'Viền xanh + dấu kiểm + nhãn chữ + rung 1 nhịp' },
+            { color: '#D97706', name: 'Lệch góc khớp tay', hex: '#D97706', role: 'Mũi tên vàng chỉ đúng ngón lệch + gợi ý sửa' },
+            { color: '#64748B', name: 'Chưa thấy bàn tay', hex: '#64748B', role: 'Khung chờ trung tính, tạm dừng chấm để không bắt lỗi oan' },
+            { color: '#0F172A', name: 'Nền tương phản cao', hex: '#0F172A', role: 'Đạt chuẩn đọc rõ dưới ánh sáng phòng khi đứng xa camera' }
+          ],
+          cards: [
+            {
+              title: 'Trì hoãn xin quyền camera và giữ chế độ học thụ động',
+              desc: 'Ứng dụng không đòi quyền camera ngay lúc mới mở. Chỉ khi người học bấm vào bước Luyện tập thì hộp thoại giải thích mới xuất hiện; nếu họ đang ở nơi công cộng và từ chối mở camera, toàn bộ lộ trình từ vựng và từ điển video vẫn học được bình thường.'
+            },
+            {
+              title: 'Phân biệt trạng thái "chưa thấy tay" với "làm sai ký hiệu"',
+              desc: 'Khi người học hạ tay xuống nghỉ hoặc bước ra khỏi khung hình, hệ thống tạm dừng chấm thay vì báo đỏ liên tục. Cách xử lý trường hợp biên này giữ cho người mới không bị cảm giác máy bắt lỗi oan.'
+            },
+            {
+              title: 'Phản hồi đa kênh không phụ thuộc vào âm thanh',
+              desc: 'Vì người dùng có cả người khiếm thính lẫn người nghe bình thường, mọi trạng thái Đạt, Chưa khớp hay Cần chỉnh góc tay đều kết hợp đồng thời màu sắc, biểu tượng hình học, nhãn chữ ngắn và nhịp rung điện thoại để người khiếm thính và người mù màu đều nhận biết rõ.'
+            },
+            {
+              title: 'Chạy mô hình nhận diện ngay trên máy khách để bảo vệ riêng tư',
+              desc: 'Tôi tích hợp MediaPipe WASM bắt 21 điểm khớp bàn tay trên chuỗi 30 khung hình và chạy bộ phân loại TensorFlow.js ngay trong trình duyệt. Không một khung hình video nào của người học rời khỏi thiết bị.'
+            }
+          ]
+        },
+        {
+          heading: 'Hệ thống màn hình và luồng thiết kế',
+          wide: true,
+          gallery: [
+            { title: 'Thiết kế giao diện trên Figma và bản chạy thực tế', images: [['media/vslv-cover.jpg', 'Tổng quan giao diện ứng dụng VSLV'], ['media/vslv-flow.jpg', 'Sơ đồ luồng màn hình học và luyện ký hiệu qua camera']] }
+          ]
+        },
+        {
+          heading: 'Phạm vi sản phẩm đã hoàn thiện',
+          metrics: [
+            { num: '3 luồng chính', label: 'thiết lập phương ngữ, học và chấm điểm qua camera, tra cứu từ điển ký hiệu.' },
+            { num: '10 màn hình', label: 'đang chạy trực tiếp trên web và đóng gói sang iOS/Android qua Capacitor.' },
+            { num: '0 khung hình', label: 'gửi lên máy chủ, toàn bộ 21 điểm khớp tay xử lý cục bộ trên trình duyệt.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Vào app trong ba bước',
-          desc: 'Đăng nhập, chọn vùng ký hiệu (chuẩn toàn quốc, TP.HCM, Hà Nội, Hải Phòng), chọn mục tiêu 5 hoặc 10 phút mỗi ngày. Quyền camera chỉ hỏi khi vào bài học, từ chối vẫn học được.'
-        },
-        {
-          title: 'Xem mẫu rồi làm theo trước camera',
-          desc: 'Video mẫu xem chậm được và có ba góc nhìn. Sau đó người học làm theo một bóng mờ hình tay; độ khớp hiện liên tục, từ 80% là đạt.'
-        },
-        {
-          title: 'Sai thì chỉ đúng chỗ lệch',
-          desc: 'Mũi tên vàng chỉ chỗ lệch kèm một câu gợi ý. Quá ba lần thì lưu vào mục cần ôn lại và cho đi tiếp. Camera không thấy tay thì không tính là sai.'
-        },
-        {
-          title: 'Phản hồi không cần âm thanh',
-          desc: 'Đúng, sai, chưa đạt đều báo bằng màu, icon, chữ và nhịp rung khác nhau, để người khiếm thính và người mù màu đều nhận ra.'
-        },
-        {
-          title: 'Code cho chạy trong trình duyệt',
-          desc: 'Tôi viết web app bằng Next.js. MediaPipe bắt 21 điểm khớp bàn tay, TensorFlow.js phân loại ký hiệu ngay trên máy người dùng, không cần server. Capacitor đóng gói thành app iOS và Android.'
-        }
-      ],
-      results: [
-        { num: '3 luồng', label: 'chính đã thiết kế xong: thiết lập, học một bài, tra từ điển.' },
-        { num: '10 trang', label: 'trong bản web đang chạy, từ lộ trình đến từ điển.' },
-        { num: '21 điểm', label: 'khớp bàn tay được theo dõi qua camera, không gửi hình lên server.' }
       ]
     },
     tiles: {
-      kicker: 'Case study · In công nghiệp',
+      kicker: 'Thiết kế sản phẩm · Chế bản in UV',
       title: 'Tranh gạch 3D cho Piramic Saigon và Đức Phát',
-      subtitle: 'Bảy năm thiết kế tranh gạch khổ lớn và giữ màu in đúng với bản thiết kế.',
+      subtitle: 'Bảy năm phát triển thư viện hơn 200 mẫu tranh gạch khổ lớn, kiểm soát màu in UV và đóng gói catalogue mở rộng đại lý cho nhà máy.',
       year: '2017 – 2024',
-      role: 'Thiết kế sản phẩm và kỹ thuật in',
-      scope: 'Thiết kế tranh gạch 3D, xử lý file in khổ lớn, quản lý màu, làm catalogue',
-      tools: 'Photoshop · Illustrator · ICC profile · máy in UV',
+      role: 'Thiết kế mẫu và chế bản in',
+      scope: 'Sáng tác mẫu tranh gạch độc quyền, chế bản khổ lớn, cân chỉnh ICC profile máy UV/lò nung, làm bộ công cụ bán hàng cho đại lý',
+      tools: 'Photoshop · Illustrator · Quản lý màu ICC · Máy in UV phẳng',
       cover: 'media/social-2.jpg',
-      context: 'Nhiều xưởng tranh gạch chỉ chép lại mẫu trên mạng: ảnh vỡ nét, màu sau khi in UV hoặc nung lệch xa bản vẽ. Muốn đại lý vật liệu chịu nhập hàng thì mẫu phải khác hàng đại trà, và in hàng loạt phải đúng màu.',
-      problems: [
+      sections: [
         {
-          title: 'Mẫu trên thị trường cũ và giống nhau',
-          desc: 'Độ phân giải thấp, không hợp với biệt thự và sảnh khách sạn mới.'
+          heading: 'Bối cảnh công việc tại hai nhà máy (2017 – 2024)',
+          lead: 'Trong 7 năm làm việc tại Đức Phát và Piramic Saigon, nhiệm vụ của tôi nằm ở điểm giao giữa mỹ thuật ứng dụng và kỹ thuật sản xuất của xưởng: vừa vẽ ra các bộ mẫu tranh gạch đủ khác biệt để đại lý vật liệu xây dựng chọn nhập thay vì hàng đại trà chép trên mạng, vừa đảm bảo khi đưa file xuống máy in UV phẳng và lò nung men thì cả lô gạch ra đúng màu như bản duyệt.'
         },
         {
-          title: 'Màu trên màn hình khác màu in',
-          desc: 'Men gạch và mực UV lên màu khác hẳn màn hình. Lệch tông da hay tông vàng kim là phải bỏ cả lô gạch.'
+          heading: 'Ba dòng sản phẩm chủ lực tôi thiết kế',
+          cards: [
+            {
+              title: 'Tranh gạch 3D và giả ngọc ốp vách',
+              desc: 'Dòng tranh điểm nhấn cho phòng khách biệt thự và nhà phố, tập trung vào độ sâu khối điêu khắc giả ngọc, hoa điểu và các chủ đề phong thủy Á Đông.'
+            },
+            {
+              title: 'Thảm gạch vô cực cho đại sảnh',
+              desc: 'Hệ hoa văn đối xứng tân cổ điển trải rộng nhiều mét vuông cho sảnh khách sạn, chiếu nghỉ cầu thang và phòng khánh tiết.'
+            },
+            {
+              title: 'Gạch họa tiết ngoại thất & sân vườn',
+              desc: 'Các mẫu gạch lát sân diện tích lớn chịu nắng mưa, thiết kế nhịp lặp họa tiết để khi ghép hàng trăm viên ngoài thực địa không bị lộ vết nối.'
+            }
+          ]
         },
         {
-          title: 'Đại lý khó tư vấn',
-          desc: 'Nhân viên cửa hàng không biết thiết kế, chỉ có ảnh phẳng rời rạc để cho chủ nhà xem.'
+          heading: 'Chế bản khổ lớn và giữ màu khi in',
+          steps: [
+            {
+              title: 'Xử lý file gốc hàng chục GB và trừ hao đường ron ghép gạch',
+              desc: 'Một bức tranh tường ghép từ hàng chục viên gạch 80×80 cm đòi hỏi mật độ điểm ảnh cao để chủ nhà đứng sát gần vẫn thấy nét cọ sắc. Khi bình file cắt ra từng viên, tôi phải tính trước độ hụt của khe ron thi công để các đường vòm và khuôn mặt không bị gãy khúc.'
+            },
+            {
+              title: 'Tách kênh mực trắng lót và lớp dầu bóng tạo độ nổi',
+              desc: 'Khác với in giấy thông thường, file đưa xuống máy in UV công nghiệp được tôi tách riêng lớp lót trắng, lớp màu CMYK và lớp phủ bóng cục bộ theo từng chi tiết cánh hoa, gân đá để bề mặt gạch bắt sáng có chiều sâu thật.'
+            },
+            {
+              title: 'Dựng ICC profile riêng cho từng đời máy in và từng mẻ men',
+              desc: 'Mực UV và men nung qua nhiệt biến đổi màu rất mạnh, đặc biệt ở các dải màu da người, vàng kim và xanh ngọc. Tôi đo và lập hồ sơ màu ICC riêng cho từng cấu hình máy tại xưởng để giảm tỷ lệ in hỏng phải hủy cả lô phôi gạch.'
+            },
+            {
+              title: 'Đóng gói catalogue theo không gian ở để đại lý dễ chốt khách',
+              desc: 'Nhân viên cửa hàng vật liệu ở tỉnh thường không có chuyên môn thiết kế nội thất. Tôi biên tập lại toàn bộ thư viện mẫu thành cuốn catalogue chia sẵn theo phòng khách, sảnh, cầu thang, phòng thờ và hỗ trợ ghép trực tiếp mẫu gạch lên ảnh chụp nhà thô của khách mua lẻ, giúp hai nhà máy mở rộng mạng lưới đại lý phân phối.'
+            }
+          ]
+        },
+        {
+          heading: 'Hình ảnh công trình sau thi công',
+          wide: true,
+          gallery: [
+            { title: 'Tranh gạch ốp vách nội thất và gạch họa tiết lát sân biệt thự', images: [['media/social-2.jpg', 'Tranh gạch 3D giả ngọc ốp tường phòng khách sau hoàn thiện'], ['media/social-1.jpg', 'Gạch họa tiết lát toàn bộ khoảng sân lớn biệt thự']] }
+          ]
+        },
+        {
+          heading: 'Quy mô sản xuất thực tế',
+          metrics: [
+            { num: '200+ mẫu', label: 'tranh gạch 3D, giả ngọc và thảm gạch sảnh thiết kế riêng cho nhà máy.' },
+            { num: '7 năm', label: 'trực tiếp làm chế bản, cân màu máy in UV phẳng và theo dõi thành phẩm lò nung.' },
+            { num: '80×80 cm', label: 'khổ từng viên phôi ghép lên mảng tường hàng chục viên vẫn khớp nét.' }
+          ]
         }
-      ],
-      steps: [
-        {
-          title: 'Thiết kế mẫu riêng',
-          desc: 'Tôi thiết kế hơn 200 mẫu tranh gạch 3D, tranh giả ngọc và thảm gạch sảnh, theo gu biệt thự, tân cổ điển và phong thủy.'
-        },
-        {
-          title: 'File đủ nét cho khổ lớn',
-          desc: 'File nặng hàng chục GB, ghép hàng chục viên 80×80 cm vẫn nét khi đứng gần. Tôi tính độ hụt đường ron giữa các viên và tách lớp mực trắng, lớp bóng cho máy in UV.'
-        },
-        {
-          title: 'Giữ màu đúng',
-          desc: 'Mỗi dòng máy in UV và mỗi loại men có một ICC profile riêng.'
-        },
-        {
-          title: 'Catalogue cho đại lý',
-          desc: 'Catalogue chia theo không gian: phòng khách, sảnh, cầu thang, phòng thờ. Tôi cũng ghép mẫu lên ảnh nhà thật của khách để đại lý dễ tư vấn.'
-        }
-      ],
-      results: [
-        { num: '200+ mẫu', label: 'tranh gạch 3D và thảm gạch sảnh do tôi thiết kế.' },
-        { num: '7 năm', label: 'làm việc với máy in UV và lò nung.' },
-        { num: '80×80 cm', label: 'mỗi viên, ghép hàng chục viên vẫn nét.' }
       ]
     }
   };
+
+  let csOpener = null;
+  let csActiveKey = null;
 
   function ensureCaseStudyModal() {
     let modal = document.getElementById('csModal');
@@ -911,11 +1177,31 @@
     modal.addEventListener('click', (e) => {
       if (e.target === modal) closeCaseStudy();
     });
-    modal.querySelector('#csCloseBtn').addEventListener('click', closeCaseStudy);
+    modal.querySelector('#csCloseBtn').addEventListener('click', () => closeCaseStudy());
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('open')) {
+      if (!modal.classList.contains('open')) return;
+      if (e.key === 'Escape') {
+        const zoom = document.getElementById('csZoom');
+        if (zoom && zoom.classList.contains('open')) return;
+        e.preventDefault();
         closeCaseStudy();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const focusables = modal.querySelectorAll(
+          'button:not([disabled]), a[href], video[controls], [tabindex]:not([tabindex="-1"])'
+        );
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
       }
     });
 
@@ -973,53 +1259,153 @@
     openZoom(img);
   });
 
-  window.openCaseStudy = function (key) {
+  function renderCaseStudySection(sec, idx) {
+    const indexLabel = String(idx + 1).padStart(2, '0');
+
+    if (sec.wide && sec.gallery) {
+      const galBlocks = sec.gallery.map((g) => `
+        <div class="cs-gal">
+          <div class="cs-gal-title">${g.title}</div>
+          <div class="cs-gal-row">
+            ${g.images.map((im) => `<img src="${im[0]}" alt="${im[1]}" title="${im[1]}" loading="lazy" tabindex="0" role="button" aria-label="Xem lớn: ${im[1]}">`).join('')}
+          </div>
+        </div>
+      `).join('');
+      return `
+        <div class="cs-section cs-wide">
+          <div class="cs-wide-head">
+            <div class="cs-sec-index">${indexLabel}</div>
+            <h3 class="cs-sec-heading">${sec.heading}</h3>
+            <span class="cs-wide-hint">Bấm vào ảnh để xem lớn</span>
+          </div>
+          ${galBlocks}
+        </div>
+      `;
+    }
+
+    const parts = [];
+    if (sec.lead) {
+      parts.push(`<p>${sec.lead}</p>`);
+    }
+    if (sec.callout) {
+      parts.push(`<div class="cs-callout">${sec.callout}</div>`);
+    }
+    if (sec.flow && sec.flow.length) {
+      const flowClass = sec.flow.length === 3 ? 'cs-flow-steps is-3step' : 'cs-flow-steps';
+      const flowItems = sec.flow.map((f) => `
+        <div class="cs-flow-step">
+          <div class="cs-flow-step-num">${f.step}</div>
+          <div class="cs-flow-step-title">${f.title}</div>
+          <div class="cs-flow-step-desc">${f.desc}</div>
+        </div>
+      `).join('');
+      parts.push(`<div class="${flowClass}">${flowItems}</div>`);
+    }
+    if (sec.ia && sec.ia.items && sec.ia.items.length) {
+      const pills = sec.ia.items.map((it) => `<span class="cs-ia-pill">${it}</span>`).join('');
+      parts.push(`
+        <div class="cs-ia-block">
+          <div class="cs-ia-label">${sec.ia.label}</div>
+          <div class="cs-ia-pills">${pills}</div>
+        </div>
+      `);
+    }
+    if (sec.swatches && sec.swatches.length) {
+      const swItems = sec.swatches.map((sw) => `
+        <div class="cs-swatch-card">
+          <div class="cs-swatch-color" style="background: ${sw.color};"></div>
+          <div class="cs-swatch-meta">
+            <div class="cs-swatch-name">${sw.name}</div>
+            <div class="cs-swatch-hex">${sw.hex}</div>
+            <div class="cs-swatch-role">${sw.role}</div>
+          </div>
+        </div>
+      `).join('');
+      parts.push(`<div class="cs-swatches-grid">${swItems}</div>`);
+    }
+    if (sec.compare) {
+      const bList = (sec.compare.beforeItems || []).map((li) => `<li>${li}</li>`).join('');
+      const aList = (sec.compare.afterItems || []).map((li) => `<li>${li}</li>`).join('');
+      parts.push(`
+        <div class="cs-compare-grid">
+          <div class="cs-compare-col is-before">
+            <span class="cs-compare-badge">${sec.compare.beforeLabel || 'Trước'}</span>
+            <ul class="cs-compare-list">${bList}</ul>
+          </div>
+          <div class="cs-compare-col is-after">
+            <span class="cs-compare-badge">${sec.compare.afterLabel || 'Sau'}</span>
+            <ul class="cs-compare-list">${aList}</ul>
+          </div>
+        </div>
+      `);
+    }
+    if (sec.cards && sec.cards.length) {
+      const colsClass = sec.cards.length === 3 ? 'cs-cards-2col is-3col' : 'cs-cards-2col';
+      const cardItems = sec.cards.map((c) => `
+        <div class="cs-mini-card">
+          <h4>${c.title}</h4>
+          <p>${c.desc}</p>
+        </div>
+      `).join('');
+      parts.push(`<div class="${colsClass}">${cardItems}</div>`);
+    }
+    if (sec.steps && sec.steps.length) {
+      const stepItems = sec.steps.map((s) => `
+        <li>
+          <div>
+            <h4>${s.title}</h4>
+            <p>${s.desc}</p>
+          </div>
+        </li>
+      `).join('');
+      parts.push(`<ol class="cs-steps">${stepItems}</ol>`);
+    }
+    if (sec.metrics && sec.metrics.length) {
+      const metricItems = sec.metrics.map((m) => `
+        <div class="cs-metric-box">
+          <div class="cs-metric-num">${m.num}</div>
+          <div class="cs-metric-label">${m.label}</div>
+        </div>
+      `).join('');
+      parts.push(`<div class="cs-metrics-grid">${metricItems}</div>`);
+    }
+
+    return `
+      <div class="cs-section">
+        <div>
+          <div class="cs-sec-index">${indexLabel}</div>
+          <h3 class="cs-sec-heading">${sec.heading}</h3>
+        </div>
+        <div class="cs-sec-content">
+          ${parts.join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  window.openCaseStudy = function (key, fromHistory) {
     const data = CASE_STUDIES[key];
     if (!data) return;
+
+    if (!document.getElementById('csModal')?.classList.contains('open')) {
+      csOpener = document.activeElement;
+    }
+    csActiveKey = key;
 
     const modal = ensureCaseStudyModal();
     const mount = modal.querySelector('#csContentMount');
     const topTag = modal.querySelector('#csTopTag');
-    if (topTag) topTag.textContent = data.kicker;
+    if (topTag) topTag.textContent = data.title;
 
-    const problemsHtml = data.problems.map((p) => `
-      <div class="cs-mini-card">
-        <h4>${p.title}</h4>
-        <p>${p.desc}</p>
-      </div>
-    `).join('');
-
-    const stepsHtml = data.steps.map((s) => `
-      <li>
-        <div>
-          <h4>${s.title}</h4>
-          <p>${s.desc}</p>
-        </div>
-      </li>
-    `).join('');
-
-    const resultsHtml = data.results.map((m) => `
-      <div class="cs-metric-box">
-        <div class="cs-metric-num">${m.num}</div>
-        <div class="cs-metric-label">${m.label}</div>
-      </div>
-    `).join('');
-
-    const galleryHtml = (data.gallery || []).map((g) => `
-      <div class="cs-gal">
-        <div class="cs-gal-title">${g.title}</div>
-        <div class="cs-gal-row">
-          ${g.images.map((im) => `<img src="${im[0]}" alt="${im[1]}" title="${im[1]}" loading="lazy" tabindex="0" role="button" aria-label="Xem lớn: ${im[1]}">`).join('')}
-        </div>
-      </div>
-    `).join('');
-    const resultIndex = galleryHtml ? '04' : '03';
+    const sectionsHtml = (data.sections || []).map((sec, idx) => renderCaseStudySection(sec, idx)).join('');
 
     const linksHtml = [
       data.liveUrl ? `<a href="${data.liveUrl}" target="_blank" rel="noopener" class="pricing-btn" style="background:#000; color:#FAFAFA; padding: 12px 24px; font-size: 14px;">${data.liveLabel}</a>` : '',
       data.repoUrl ? `<a href="${data.repoUrl}" target="_blank" rel="noopener" class="pricing-btn" style="background:#FAFAFA; color:#000; border: 1px solid #000; padding: 12px 24px; font-size: 14px;">Mã nguồn trên GitHub ↗</a>` : '',
       data.figmaUrl ? `<a href="${data.figmaUrl}" target="_blank" rel="noopener" class="pricing-btn" style="background:#FAFAFA; color:#000; border: 1px solid #000; padding: 12px 24px; font-size: 14px;">File Figma ↗</a>` : ''
-    ].join('');
+    ].filter(Boolean).join('');
+
+    const coverPosStyle = data.coverPos ? ` style="object-position: ${data.coverPos};"` : '';
 
     mount.innerHTML = `
       <div class="cs-hero">
@@ -1036,7 +1422,7 @@
             <div class="cs-meta-val">${data.role}</div>
           </div>
           <div>
-            <div class="cs-meta-label">VIỆC TÔI LÀM</div>
+            <div class="cs-meta-label">PHẠM VI</div>
             <div class="cs-meta-val">${data.scope}</div>
           </div>
           <div>
@@ -1051,56 +1437,11 @@
         <video src="${data.video}" poster="${data.cover}" class="cs-cover-video" controls playsinline preload="metadata"></video>
       </div>` : `
       <div class="cs-cover-wrap">
-        <img src="${data.cover}" alt="${data.title}" class="cs-cover-img">
+        <img src="${data.cover}" alt="${data.title}" class="cs-cover-img"${coverPosStyle}>
       </div>`}
 
       <div class="cs-body">
-        <div class="cs-section">
-          <div>
-            <div class="cs-sec-index">01</div>
-            <h3 class="cs-sec-heading">${data.problemHeading || 'Vấn đề'}</h3>
-          </div>
-          <div class="cs-sec-content">
-            <p>${data.context}</p>
-            <div class="cs-cards-2col">
-              ${problemsHtml}
-            </div>
-          </div>
-        </div>
-
-        <div class="cs-section">
-          <div>
-            <div class="cs-sec-index">02</div>
-            <h3 class="cs-sec-heading">Cách làm</h3>
-          </div>
-          <div class="cs-sec-content">
-            <ol class="cs-steps">
-              ${stepsHtml}
-            </ol>
-          </div>
-        </div>
-
-        ${galleryHtml ? `
-        <div class="cs-section cs-wide">
-          <div class="cs-wide-head">
-            <div class="cs-sec-index">03</div>
-            <h3 class="cs-sec-heading">${data.galleryHeading || 'Ấn phẩm'}</h3>
-            <span class="cs-wide-hint">Bấm vào ảnh để xem lớn</span>
-          </div>
-          ${galleryHtml}
-        </div>` : ''}
-
-        <div class="cs-section">
-          <div>
-            <div class="cs-sec-index">${resultIndex}</div>
-            <h3 class="cs-sec-heading">Kết quả</h3>
-          </div>
-          <div class="cs-sec-content">
-            <div class="cs-metrics-grid">
-              ${resultsHtml}
-            </div>
-          </div>
-        </div>
+        ${sectionsHtml}
       </div>
 
       ${linksHtml ? `<div class="cs-footer-bar"><div style="display: flex; gap: 12px; flex-wrap: wrap;">${linksHtml}</div></div>` : ''}
@@ -1110,14 +1451,50 @@
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
     modal.scrollTop = 0;
+
+    if (!fromHistory && window.location.hash !== '#case-' + key) {
+      history.pushState({ cs: key }, '', '#case-' + key);
+    }
+
+    const closeBtn = modal.querySelector('#csCloseBtn');
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
   };
 
-  window.closeCaseStudy = function () {
+  window.closeCaseStudy = function (fromHistory) {
     const modal = document.getElementById('csModal');
-    if (!modal) return;
+    if (!modal || !modal.classList.contains('open')) return;
     modal.querySelectorAll('video').forEach((v) => v.pause());
     modal.classList.remove('open');
     document.body.style.overflow = '';
+    csActiveKey = null;
+
+    if (!fromHistory && window.location.hash.indexOf('#case-') === 0) {
+      history.pushState(null, '', window.location.pathname + window.location.search);
+    }
+
+    if (csOpener && typeof csOpener.focus === 'function') {
+      csOpener.focus({ preventScroll: true });
+    }
+    csOpener = null;
   };
+
+  function syncCaseStudyFromHash() {
+    const match = window.location.hash.match(/^#case-([a-z0-9]+)$/i);
+    if (match && CASE_STUDIES[match[1]]) {
+      if (csActiveKey !== match[1]) window.openCaseStudy(match[1], true);
+    } else if (document.getElementById('csModal')?.classList.contains('open')) {
+      window.closeCaseStudy(true);
+    }
+  }
+
+  window.addEventListener('popstate', syncCaseStudyFromHash);
+  window.addEventListener('hashchange', syncCaseStudyFromHash);
+  if (window.location.hash.indexOf('#case-') === 0) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', syncCaseStudyFromHash);
+    } else {
+      syncCaseStudyFromHash();
+    }
+  }
 
 })();

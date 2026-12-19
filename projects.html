@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dự án · Lê Bá Duy Quang</title>
-  <meta name="description" content="Dự án của Lê Bá Duy Quang: web, app, ảnh kiến trúc và in ấn.">
+  <meta name="description" content="Dự án UX/UI, web, ảnh kiến trúc và in ấn của Lê Bá Duy Quang, kèm case study ghi rõ phần việc đã làm.">
   <meta name="author" content="Lê Bá Duy Quang">
   <meta name="theme-color" content="#000000">
 
@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Astra CSS -->
-  <link rel="stylesheet" href="assets/styles/astra.css?v=3.7">
+  <link rel="stylesheet" href="assets/styles/astra.css?v=4.1">
 </head>
 <body>
 
@@ -76,6 +76,11 @@
     </div>
 
     <div class="header-right">
+      <nav class="header-nav-pill" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="projects.html" class="active">Dự án</a>
+        <a href="about.html">Về tôi</a>
+      </nav>
       <a href="contact.html" class="contact-pill">
         <div class="contact-pill-avatar-wrap">
           <img src="media/portrait.jpg" alt="Lê Bá Duy Quang" class="contact-pill-avatar">
@@ -98,7 +103,7 @@
     </div>
   </header>
 
-  <main style="padding-top: 100px;">
+  <main class="subpage-main">
     <section class="section-paper">
       <div class="paper-grid">
         <div class="services-head" style="margin-bottom: 20px;">
@@ -106,7 +111,7 @@
           <div class="section-count-tag">2017 – 2026</div>
         </div>
         <p style="font-size: 16px; color: var(--text-dark-muted); max-width: 760px; line-height: 1.65;">
-          Web, app, ảnh và in ấn. Dự án nào có nút “Xem case study” thì có bài viết về cách tôi làm.
+          Mỗi dự án ghi rõ phần tôi làm. Bấm “Xem case study” để đọc vấn đề, cách làm và kết quả.
         </p>
 
         <div class="project-filters">
@@ -117,181 +122,198 @@
           <button class="filter-btn" type="button" data-filter="motion" aria-pressed="false">Video và 3D</button>
         </div>
 
+        <h2 class="sr-only">Danh sách dự án</h2>
         <div class="projects-gallery-grid">
-          <div class="project-work-card" data-cat="motion">
-            <img src="media/ttg/poster.jpg" alt="Căn hộ A.09.03 dựng 3D" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/hygge.jpg" alt="Căn phòng gác xép của app hygge, ban đêm" class="project-work-thumb" width="1000" height="564" loading="eager" fetchpriority="high" decoding="async" style="object-position: center;">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Bài test · Video 3D</span>
+                <span class="project-work-tag">UX research · UI app · Đồ án khóa học</span>
               </div>
-              <h3 class="project-work-title">Lancaster Lincoln, căn A.09.03</h3>
-              <p class="project-work-desc">Clip 15 giây đi từ mặt bằng tầng tới căn hộ 3D. Tường lấy thẳng từ bản vẽ PDF, dựng trong Blender, chữ ráp trong Remotion.</p>
+              <h3 class="project-work-title">hygge, app tập trung không gây áp lực</h3>
+              <p class="project-work-desc">Đồ án khóa UX Research &amp; Strategy, đề tài FOMO và mất phương hướng khi học. Tôi làm từ nghiên cứu, persona, 13 luồng tới 146 màn hình trên Figma, rồi dựng bản demo chạy được.</p>
               <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('lincoln')">Xem case study</button>
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('hygge')">Xem case study</button>
+                <a href="https://hygge-demo.vercel.app/?demo" target="_blank" rel="noopener" class="project-work-link">Mở bản demo ↗</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="photo">
-            <img src="media/nyah-photo-1.jpg" alt="Ny'ah Phú Định" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/vslv.jpg" alt="VSLV, app học ngôn ngữ ký hiệu Việt" class="project-work-thumb" width="1000" height="562" loading="eager" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Ảnh kiến trúc · Landing page</span>
-              </div>
-              <h3 class="project-work-title">Ny'ah Phú Định</h3>
-              <p class="project-work-desc">Compound 50 căn ở Quận 8. Tôi chụp ảnh, thiết kế và dựng landing page, rồi xem heatmap để sửa lại giao diện.</p>
-              <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyah')">Xem case study</button>
-                <a href="#" class="project-work-link" onclick="openLightbox(['media/nyah-photo-1.jpg','media/nyah-photo-2.jpg','media/nyah-photo-3.jpg'], 'Compound Ny\'ah Phú Định'); return false;">Xem bộ ảnh ↗</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-work-card" data-cat="design">
-            <img src="media/npd/cover.jpg" alt="Ấn phẩm Ny'ah Phú Định" class="project-work-thumb" loading="lazy">
-            <div class="project-work-body">
-              <div class="project-work-tags">
-                <span class="project-work-tag">Sale kit · In ấn · Social</span>
-              </div>
-              <h3 class="project-work-title">Ấn phẩm Ny'ah Phú Định</h3>
-              <p class="project-work-desc">Sale kit, datasheet mẫu nhà, biển bảng công trường và bài đăng, cùng một thông điệp và một hệ màu.</p>
-              <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyahprint')">Xem case study</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-work-card" data-cat="web">
-            <img src="media/vslv-cover.jpg" alt="VSLV, app học ngôn ngữ ký hiệu Việt" class="project-work-thumb" loading="lazy">
-            <div class="project-work-body">
-              <div class="project-work-tags">
-                <span class="project-work-tag">Figma · Design system · Next.js</span>
+                <span class="project-work-tag">Trưởng nhóm 3 người · UX/UI · App học tập</span>
               </div>
               <h3 class="project-work-title">VSLV, app học ngôn ngữ ký hiệu</h3>
-              <p class="project-work-desc">Xem mẫu, làm theo trước camera, máy chấm đúng sai ngay trong trình duyệt. Thiết kế trên Figma, code bằng Next.js và MediaPipe.</p>
+              <p class="project-work-desc">Người tự học ký hiệu qua video không biết tay mình sai ở đâu. Tôi thiết kế luồng xem mẫu, làm theo trước camera và được chỉ đúng ngón cần sửa, rồi dựng app chạy ngay trên trình duyệt.</p>
               <div class="cs-btn-row">
                 <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('vslv')">Xem case study</button>
                 <a href="https://quang507.github.io/VSL/" target="_blank" rel="noopener" class="project-work-link">Mở app ↗</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="design">
-            <img src="media/goi-1.jpg" alt="Xưởng bao bì GÓI" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/radar.jpg" alt="Trang chủ NhaDat Radar" class="project-work-thumb" width="1000" height="651" loading="eager" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Design system · Website · Bot báo giá</span>
-              </div>
-              <h3 class="project-work-title">Xưởng bao bì GÓI</h3>
-              <p class="project-work-desc">Nhận diện, ảnh sản phẩm và website 11 trang. Kèm bot báo giá hộp giấy, đã thử trên 1.400 đơn mẫu.</p>
-              <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('goi')">Xem case study</button>
-                <a href="https://goi-v2.vercel.app" target="_blank" rel="noopener" class="project-work-link">Mở trang web ↗</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-work-card" data-cat="web">
-            <img src="media/shot-nyah-landing.jpg" alt="Landing page Villa Ny'ah" class="project-work-thumb" loading="lazy">
-            <div class="project-work-body">
-              <div class="project-work-tags">
-                <span class="project-work-tag">Figma · Frontend</span>
-              </div>
-              <h3 class="project-work-title">Villa Ny'ah ven sông</h3>
-              <p class="project-work-desc">Landing page cho khu biệt thự ven sông Cầu Tràm. Thiết kế trên Figma, tự code, chỉnh vị trí nút đặt lịch theo heatmap.</p>
-              <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyah')">Xem case study</button>
-                <a href="https://polite-hamster-cf3510.netlify.app/" target="_blank" rel="noopener" class="project-work-link">Xem demo ↗</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-work-card" data-cat="web">
-            <img src="media/shot-nhadat-radar.jpg" alt="Trang chủ NhaDat Radar" class="project-work-thumb" loading="lazy">
-            <div class="project-work-body">
-              <div class="project-work-tags">
-                <span class="project-work-tag">Figma · Next.js · Supabase</span>
+                <span class="project-work-tag">Thiết kế sản phẩm · Web tìm nhà đất</span>
               </div>
               <h3 class="project-work-title">NhaDat Radar</h3>
-              <p class="project-work-desc">Trang tìm nhà đất gom tin từ 9 nguồn: hơn 22.700 tin ở 116 quận huyện, tự lọc tin trùng, có bản đồ và định giá bằng AI.</p>
+              <p class="project-work-desc">Cùng một căn nhà thường bị đăng lại nhiều lần với giá khác nhau. Tôi thiết kế và dựng trang gom tin từ 9 nguồn, gộp tin trùng rồi đặt lên bản đồ: hơn 22.700 tin ở 116 quận huyện.</p>
               <div class="cs-btn-row">
                 <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('radar')">Xem case study</button>
                 <a href="https://nhadatradar.com" target="_blank" rel="noopener" class="project-work-link">Mở nhadatradar.com ↗</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="web">
-            <img src="media/shot-nha-dat-chatbot.jpg" alt="Chatbot Nhã Đạt" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="design web">
+            <img src="media/cards/goi.jpg" alt="Hộp giấy của xưởng bao bì GÓI" class="project-work-thumb" width="1000" height="747" loading="lazy" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Chatbot · Giọng nói</span>
+                <span class="project-work-tag">Nhận diện · Design system · Website</span>
+              </div>
+              <h3 class="project-work-title">Xưởng bao bì GÓI</h3>
+              <p class="project-work-desc">Chủ shop nhỏ ngại hỏi giá in hộp vì không rành thuật ngữ nhà in. Tôi làm nhận diện, chụp ảnh sản phẩm và thiết kế website 11 trang công khai giá từ 100 hộp, kèm bot báo giá.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('goi')">Xem case study</button>
+                <a href="https://goi-v2.vercel.app" target="_blank" rel="noopener" class="project-work-link">Mở trang web ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="photo web">
+            <img src="media/cards/nyah.jpg" alt="Mặt tiền compound Ny'ah Phú Định" class="project-work-thumb" width="1000" height="750" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">Ảnh kiến trúc · Landing page · Nhã Đạt</span>
+              </div>
+              <h3 class="project-work-title">Ny'ah Phú Định</h3>
+              <p class="project-work-desc">Compound 50 căn ở Quận 8. Tôi chụp ảnh căn mẫu, thiết kế landing page, rồi xem bản ghi phiên trên Clarity để đưa ảnh thật lên đầu trang và rút form đặt lịch còn 2 ô.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyah')">Xem case study</button>
+                <a href="#" class="project-work-link" onclick="openLightbox(['media/nyah-photo-1.jpg','media/nyah-photo-2.jpg','media/nyah-photo-3.jpg'], 'Compound Ny\'ah Phú Định'); return false;">Xem bộ ảnh ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="design">
+            <img src="media/cards/nyahprint.jpg" alt="Ấn phẩm Ny'ah Phú Định" class="project-work-thumb" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">Sale kit · In ấn · Bài đăng fanpage</span>
+              </div>
+              <h3 class="project-work-title">Ấn phẩm Ny'ah Phú Định</h3>
+              <p class="project-work-desc">Một câu định vị đi qua sale kit, 5 tờ datasheet mẫu nhà, biển bảng công trường và bài fanpage. File in tôi dựng theo kích thước đo tại chỗ lắp.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyahprint')">Xem case study</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/villa.jpg" alt="Landing page Villa Ny'ah" class="project-work-thumb" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">UI landing page · Nhã Đạt</span>
+              </div>
+              <h3 class="project-work-title">Villa Ny'ah ven sông</h3>
+              <p class="project-work-desc">Landing page cho khu biệt thự ven sông Cầu Tràm. Tôi thiết kế trên Figma, dựng trang, rồi dời nút đặt lịch theo heatmap.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('nyah')">Xem case study</button>
+                <a href="https://polite-hamster-cf3510.netlify.app/" target="_blank" rel="noopener" class="project-work-link">Xem demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/chatbot.jpg" alt="Chatbot Nhã Đạt" class="project-work-thumb" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">Thiết kế hội thoại · Màn hình nhà mẫu</span>
               </div>
               <h3 class="project-work-title">Chatbot Nhã Đạt</h3>
-              <p class="project-work-desc">Chatbot trả lời bảng giá và lịch thanh toán từ dữ liệu của dự án, và tự lật slide theo giọng nói của tư vấn viên.</p>
+              <p class="project-work-desc">Buổi tối không có sale trực để trả lời giá; ở nhà mẫu, sale phải quay lưng tìm slide. Tôi thiết kế chatbot chỉ trả lời từ dữ liệu dự án và màn TV tự đổi slide theo lời tư vấn.</p>
               <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('radar')">Xem case study</button>
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('chatbot')">Xem case study</button>
                 <a href="https://nha-dat-chatbot.vercel.app" target="_blank" rel="noopener" class="project-work-link">Dùng thử ↗</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="web">
-            <img src="media/shot-corio-coffee.jpg" alt="Corio Coffee" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="motion">
+            <img src="media/cards/lincoln.jpg" alt="Căn hộ A.09.03 dựng 3D" class="project-work-thumb" width="1000" height="562" loading="lazy" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Giao diện · Web bán hàng</span>
+                <span class="project-work-tag">Bài test tuyển dụng · Video 3D</span>
               </div>
-              <h3 class="project-work-title">Corio Coffee</h3>
-              <p class="project-work-desc">Thiết kế và code trang bán cà phê sấy lạnh, đặt hàng nhanh trên điện thoại.</p>
+              <h3 class="project-work-title">Lancaster Lincoln, căn A.09.03</h3>
+              <p class="project-work-desc">Clip 15 giây đi từ mặt bằng tầng vào căn hộ 3D. Tôi dựng tường theo đúng nét bản vẽ PDF trong Blender, phần chữ và diện tích làm trong Remotion.</p>
               <div class="cs-btn-row">
-                <a href="https://corio-coffee.vercel.app" target="_blank" rel="noopener" class="cs-trigger-btn">Mở trang web ↗</a>
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('lincoln')">Xem case study</button>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="photo">
-            <img src="media/farm-2.jpg" alt="Nông trại Đan Mạch" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="web">
+            <img src="media/cards/corio.jpg" alt="Trang bán hàng Corio Coffee" class="project-work-thumb" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">UI web bán hàng</span>
+              </div>
+              <h3 class="project-work-title">Corio Coffee</h3>
+              <p class="project-work-desc">Trang bán cà phê sấy lạnh. Tôi thiết kế và dựng luồng đặt hàng ngắn cho người mua bằng điện thoại.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openLightbox(['media/shot-corio-coffee.jpg'], 'Corio Coffee · Giao diện web bán hàng')">Xem giao diện</button>
+                <a href="https://github.com/quang507/Corio-coffee" target="_blank" rel="noopener" class="project-work-link">Mã nguồn ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="design">
+            <img src="media/cards/tiles.jpg" alt="Tranh gạch 3D ốp tường phòng khách" class="project-work-thumb" width="956" height="717" loading="lazy" decoding="async">
+            <div class="project-work-body">
+              <div class="project-work-tags">
+                <span class="project-work-tag">Thiết kế sản phẩm · Chế bản in UV</span>
+              </div>
+              <h3 class="project-work-title">Tranh gạch 3D</h3>
+              <p class="project-work-desc">Bảy năm vẽ mẫu tranh gạch và thảm gạch sảnh cho Đức Phát và Piramic Saigon, kèm chia file in khổ lớn theo từng viên 80×80 cm.</p>
+              <div class="cs-btn-row">
+                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('tiles')">Xem case study</button>
+                <a href="#" class="project-work-link" onclick="openLightbox(['media/social-2.jpg','media/social-1.jpg'], 'Tranh gạch 3D'); return false;">Xem mẫu ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-work-card" data-cat="photo">
+            <img src="media/cards/farm.jpg" alt="Nông trại ở Đan Mạch" class="project-work-thumb" width="1000" height="750" loading="lazy" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
                 <span class="project-work-tag">Ảnh · Drone</span>
               </div>
               <h3 class="project-work-title">Nông trại Đan Mạch</h3>
-              <p class="project-work-desc">Ảnh và tư liệu bốn mùa, chụp trong 16 tháng làm ở Axel Månsson A/S.</p>
+              <p class="project-work-desc">Ảnh nông trại và vùng quê qua bốn mùa, chụp trong 16 tháng làm việc ở Axel Månsson A/S.</p>
               <div class="cs-btn-row">
-                <a href="#" class="cs-trigger-btn" onclick="openLightbox(['media/farm-2.jpg','media/brand-2.jpg','media/packaging-1.jpg','media/product-2.jpg','media/packaging-2.jpg','media/print-1.jpg'], 'Nông trại &amp; Vùng quê Đan Mạch'); return false;">Xem bộ ảnh (6 ảnh) ↗</a>
+                <a href="#" class="cs-trigger-btn" onclick="openLightbox(['media/farm-2.jpg','media/brand-2.jpg','media/packaging-1.jpg','media/product-2.jpg','media/packaging-2.jpg','media/print-1.jpg'], 'Nông trại và vùng quê Đan Mạch'); return false;">Xem bộ ảnh (6 ảnh) ↗</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="project-work-card" data-cat="photo">
-            <img src="media/social-5.jpg" alt="Nyhavn Copenhagen" class="project-work-thumb" loading="lazy">
+          <article class="project-work-card" data-cat="photo">
+            <img src="media/cards/europe.jpg" alt="Nyhavn, Copenhagen" class="project-work-thumb" width="1000" height="750" loading="lazy" decoding="async">
             <div class="project-work-body">
               <div class="project-work-tags">
-                <span class="project-work-tag">Ảnh · Kiến trúc</span>
+                <span class="project-work-tag">Ảnh kiến trúc</span>
               </div>
               <h3 class="project-work-title">Kiến trúc châu Âu</h3>
-              <p class="project-work-desc">Copenhagen và Rome: tỷ lệ không gian, vật liệu và ánh sáng tự nhiên.</p>
+              <p class="project-work-desc">Ảnh phố và công trình ở Copenhagen và Rome, để ý tỷ lệ, vật liệu và ánh sáng tự nhiên.</p>
               <div class="cs-btn-row">
-                <a href="#" class="cs-trigger-btn" onclick="openLightbox(['media/social-5.jpg','media/farm-1.jpg','media/farm-3.jpg','media/social-4.jpg'], 'Kiến trúc Đô thị Châu Âu'); return false;">Xem bộ ảnh (4 ảnh) ↗</a>
+                <a href="#" class="cs-trigger-btn" onclick="openLightbox(['media/social-5.jpg','media/farm-1.jpg','media/farm-3.jpg','media/social-4.jpg'], 'Kiến trúc đô thị châu Âu'); return false;">Xem bộ ảnh (4 ảnh) ↗</a>
               </div>
             </div>
-          </div>
-
-          <div class="project-work-card" data-cat="design">
-            <img src="media/social-2.jpg" alt="Tranh gạch 3D" class="project-work-thumb" loading="lazy">
-            <div class="project-work-body">
-              <div class="project-work-tags">
-                <span class="project-work-tag">Thiết kế sản phẩm · In UV</span>
-              </div>
-              <h3 class="project-work-title">Tranh gạch 3D</h3>
-              <p class="project-work-desc">Hơn 200 mẫu tranh gạch 3D và thảm gạch sảnh cho Piramic Saigon và Đức Phát.</p>
-              <div class="cs-btn-row">
-                <button type="button" class="cs-trigger-btn" onclick="openCaseStudy('tiles')">Xem case study</button>
-                <a href="#" class="project-work-link" onclick="openLightbox(['media/social-2.jpg','media/social-1.jpg'], 'Tranh gạch Mỹ thuật 3D'); return false;">Xem mẫu ↗</a>
-              </div>
-            </div>
-          </div>
+          </article>
         </div>
 
         <div class="paper-divider" style="margin: 80px 0 40px;"></div>
@@ -303,7 +325,7 @@
         <div class="tools-items-list">
           <div class="tool-box-card">
             <div>
-              <h4 class="tool-box-title">Tìm Hình Quang</h4>
+              <h3 class="tool-box-title">Tìm Hình Quang</h3>
               <div class="tool-box-tech">Python · Streamlit · CLIP · FAISS</div>
               <p class="tool-box-desc">Tìm ảnh bằng mô tả tiếng Việt và lọc ảnh trùng trong kho hơn 10.000 ảnh, ra kết quả dưới 2 giây.</p>
             </div>
@@ -312,7 +334,7 @@
 
           <div class="tool-box-card">
             <div>
-              <h4 class="tool-box-title">Giám sát cổng xe công trường</h4>
+              <h3 class="tool-box-title">Giám sát cổng xe công trường</h3>
               <div class="tool-box-tech">Python · ONNX Runtime · RF-DETR · SQLite</div>
               <p class="tool-box-desc">Camera 4G ở công trường không có mạng cố định. Phần mềm tự nhận xe bồn, xe tải và gửi báo cáo theo ca qua Telegram.</p>
             </div>
@@ -321,7 +343,7 @@
 
           <div class="tool-box-card">
             <div>
-              <h4 class="tool-box-title">Quy trình làm video AI theo kịch bản</h4>
+              <h3 class="tool-box-title">Quy trình làm video AI theo kịch bản</h3>
               <div class="tool-box-tech">Google Flow (Veo) · Seedance · ComfyUI · Premiere Pro</div>
               <p class="tool-box-desc">Từ storyboard tới bản dựng, giữ nhân vật, bối cảnh và ánh sáng đồng nhất giữa các cảnh.</p>
             </div>
@@ -335,11 +357,16 @@
   <!-- Lightbox Modal -->
   <div class="lightbox" id="lightbox" style="z-index: 10000;" role="dialog" aria-modal="true" aria-label="Xem ảnh chi tiết">
     <div class="lb-bar">
-      <span id="lbTitle">Chi tiết ảnh</span>
-      <button class="lb-close" type="button" onclick="closeLightbox()">Đóng ✕</button>
+      <div class="lb-bar-meta">
+        <span id="lbTitle">Chi tiết ảnh</span>
+        <span class="lb-count" id="lbCount"></span>
+      </div>
+      <button class="lb-close" type="button" id="lbCloseBtn" onclick="closeLightbox()">Đóng ✕</button>
     </div>
     <div class="lb-stage">
+      <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Ảnh trước">‹</button>
       <div class="lb-stage-media" id="lbStageMedia"></div>
+      <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Ảnh tiếp theo">›</button>
     </div>
     <div class="lb-thumbs" id="lbThumbs"></div>
   </div>
@@ -369,8 +396,9 @@
         <div>
           <div style="font-size: 12px; color: var(--text-light-subtle); margin-bottom: 12px;">NƠI KHÁC</div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px;">
-            <a href="https://www.behance.net/quanglee1996" target="_blank" rel="noopener">Behance ↗</a>
+            <a href="https://www.linkedin.com/in/quangle507" target="_blank" rel="noopener">LinkedIn ↗</a>
             <a href="https://github.com/quang507" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://zalo.me/0346689460" target="_blank" rel="noopener">Zalo ↗</a>
           </div>
         </div>
       </div>
@@ -382,7 +410,7 @@
     </div>
   </footer>
 
-  <script src="assets/astra.js?v=3.7"></script>
+  <script src="assets/astra.js?v=4.1"></script>
   <script>
     // Filter logic
     const filterBtns = document.querySelectorAll('.filter-btn');
@@ -394,13 +422,23 @@
         btn.setAttribute('aria-pressed', 'true');
         const filter = btn.dataset.filter;
 
-        workCards.forEach(card => {
-          if (filter === 'all' || card.dataset.cat === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
+        const applyFilter = () => {
+          workCards.forEach(card => {
+            const cats = (card.dataset.cat || '').split(/\s+/);
+            if (filter === 'all' || cats.includes(filter)) {
+              card.classList.remove('hidden');
+              card.classList.add('in-view');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        };
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (document.startViewTransition && !calm) {
+          document.startViewTransition(applyFilter);
+        } else {
+          applyFilter();
+        }
       });
     });
 
@@ -409,40 +447,91 @@
     const lbStage = document.getElementById('lbStageMedia');
     const lbThumbs = document.getElementById('lbThumbs');
     const lbTitle = document.getElementById('lbTitle');
+    const lbCount = document.getElementById('lbCount');
+    const lbPrev = document.getElementById('lbPrev');
+    const lbNext = document.getElementById('lbNext');
+    const lbCloseBtn = document.getElementById('lbCloseBtn');
+    let lbImages = [];
+    let lbIdx = 0;
+    let lbOpener = null;
+
+    function renderLightboxFrame(idx) {
+      if (!lbImages.length) return;
+      lbIdx = (idx + lbImages.length) % lbImages.length;
+      const title = lbTitle.textContent;
+      lbStage.innerHTML = `<img src="${lbImages[lbIdx]}" alt="${title} (${lbIdx + 1}/${lbImages.length})" decoding="async">`;
+      if (lbCount) {
+        lbCount.textContent = lbImages.length > 1 ? `${lbIdx + 1} / ${lbImages.length}` : '';
+      }
+      const thumbs = lbThumbs.querySelectorAll('img');
+      thumbs.forEach((t, i) => t.classList.toggle('on', i === lbIdx));
+      // Tải sẵn ảnh kế tiếp để bấm sang không bị khựng
+      if (lbImages.length > 1) {
+        const next = new Image();
+        next.src = lbImages[(lbIdx + 1) % lbImages.length];
+      }
+    }
 
     function openLightbox(images, title) {
       if (!images || !images.length) return;
+      lbOpener = document.activeElement;
+      lbImages = images;
       lbTitle.textContent = title;
       lbThumbs.innerHTML = '';
 
-      function showImage(idx) {
-        lbStage.innerHTML = `<img src="${images[idx]}" alt="${title}">`;
-        const thumbs = lbThumbs.querySelectorAll('img');
-        thumbs.forEach((t, i) => t.classList.toggle('on', i === idx));
+      const multi = images.length > 1;
+      lbPrev.style.display = multi ? '' : 'none';
+      lbNext.style.display = multi ? '' : 'none';
+      lbThumbs.style.display = multi ? '' : 'none';
+
+      if (multi) {
+        images.forEach((src, idx) => {
+          const thumb = document.createElement('img');
+          // Ảnh nhỏ lấy bản thu gọn trong media/thumb, thiếu thì mới dùng ảnh gốc
+          const small = src.replace(/^media\/([^\/]+)$/, 'media/thumb/$1');
+          thumb.onerror = () => { thumb.onerror = null; thumb.src = src; };
+          thumb.src = small;
+          thumb.decoding = 'async';
+          thumb.alt = `${title} ${idx + 1}`;
+          thumb.addEventListener('click', () => renderLightboxFrame(idx));
+          lbThumbs.appendChild(thumb);
+        });
       }
 
-      images.forEach((src, idx) => {
-        const thumb = document.createElement('img');
-        thumb.src = src;
-        thumb.addEventListener('click', () => showImage(idx));
-        lbThumbs.appendChild(thumb);
-      });
-
-      showImage(0);
+      renderLightboxFrame(0);
       lb.classList.add('open');
       document.body.classList.add('lightbox-open');
       document.body.style.overflow = 'hidden';
+      if (lbCloseBtn) lbCloseBtn.focus({ preventScroll: true });
     }
 
     function closeLightbox() {
       lb.classList.remove('open');
       document.body.classList.remove('lightbox-open');
       document.body.style.overflow = '';
+      if (lbOpener && typeof lbOpener.focus === 'function') {
+        lbOpener.focus({ preventScroll: true });
+      }
+      lbOpener = null;
     }
 
+    lbPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      renderLightboxFrame(lbIdx - 1);
+    });
+    lbNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      renderLightboxFrame(lbIdx + 1);
+    });
+
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && lb.classList.contains('open')) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') {
         closeLightbox();
+      } else if (e.key === 'ArrowLeft' && lbImages.length > 1) {
+        renderLightboxFrame(lbIdx - 1);
+      } else if (e.key === 'ArrowRight' && lbImages.length > 1) {
+        renderLightboxFrame(lbIdx + 1);
       }
     });
   </script>

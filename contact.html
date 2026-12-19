@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Astra CSS -->
-  <link rel="stylesheet" href="assets/styles/astra.css?v=3.7">
+  <link rel="stylesheet" href="assets/styles/astra.css?v=4.1">
 </head>
 <body>
 
@@ -76,7 +76,12 @@
     </div>
 
     <div class="header-right">
-      <a href="contact.html" class="contact-pill">
+      <nav class="header-nav-pill" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="projects.html">Dự án</a>
+        <a href="about.html">Về tôi</a>
+      </nav>
+      <a href="#cfName" class="contact-pill" aria-current="page">
         <div class="contact-pill-avatar-wrap">
           <img src="media/portrait.jpg" alt="Lê Bá Duy Quang" class="contact-pill-avatar">
           <span class="contact-pill-status"></span>
@@ -98,20 +103,17 @@
     </div>
   </header>
 
-  <main style="padding-top: 100px;">
-    <section class="section-paper">
+  <main class="subpage-main">
+    <section class="section-paper contact-one-screen">
       <div class="paper-grid">
-        <div class="services-head" style="margin-bottom: 40px;">
-          <h1 class="section-big-title">Liên hệ</h1>
-        </div>
-
         <div class="contact-page-grid">
           <!-- Left: Contact Details -->
-          <div>
-            <h2 class="statement-main" style="font-size: clamp(28px, 3vw, 40px); margin-bottom: 16px;">
+          <div class="contact-left-col">
+            <h1 class="section-big-title contact-screen-title">Liên hệ</h1>
+            <h2 class="statement-main contact-lead-heading">
               Nhắn Zalo hoặc gọi là nhanh nhất.
             </h2>
-            <p style="font-size: 16px; color: var(--text-dark-muted); line-height: 1.6; margin-bottom: 24px;">
+            <p class="contact-lead-sub">
               Tuyển dụng hay dự án, cứ nhắn. Tôi ở TP.HCM, làm từ xa được.
             </p>
 
@@ -125,8 +127,12 @@
                 <a href="mailto:quanggooner1996@gmail.com" class="contact-info-val">quanggooner1996@gmail.com ↗</a>
               </div>
               <div class="contact-info-item">
-                <span class="contact-info-label">GITHUB</span>
-                <a href="https://github.com/quang507" target="_blank" rel="noopener" class="contact-info-val">github.com/quang507 ↗</a>
+                <span class="contact-info-label">HỒ SƠ</span>
+                <span class="contact-info-val">
+                  <a href="https://github.com/quang507" target="_blank" rel="noopener">GitHub ↗</a>
+                  <span style="color: var(--text-dark-subtle); margin: 0 6px;">·</span>
+                  <a href="https://www.linkedin.com/in/quangle507" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </span>
               </div>
               <div class="contact-info-item">
                 <span class="contact-info-label">NƠI LÀM VIỆC</span>
@@ -134,7 +140,7 @@
               </div>
             </div>
 
-            <div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px;">
+            <div class="contact-cv-actions">
               <a href="assets/docs/Quang's CV.pdf" target="_blank" rel="noopener" class="hero-intro-btn primary">Tải CV tiếng Việt</a>
               <a href="assets/docs/Quang's CV English.pdf" target="_blank" rel="noopener" class="hero-intro-btn">CV English</a>
             </div>
@@ -142,43 +148,47 @@
 
           <!-- Right: Message Form -->
           <div class="astra-form-card">
-            <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 24px;">Hoặc để lại lời nhắn</h3>
+            <h2 class="contact-form-heading">Hoặc để lại lời nhắn</h2>
             <form id="contactForm" action="https://formspree.io/f/mgobvrnl" method="POST">
-              <div class="form-field-group">
-                <label for="cfName">Họ tên</label>
-                <input type="text" id="cfName" name="name" class="form-field-input" required autocomplete="name" placeholder="Ví dụ: Nguyễn Văn A">
+              <div class="form-row-2col">
+                <div class="form-field-group">
+                  <label for="cfName">Họ tên</label>
+                  <input type="text" id="cfName" name="name" class="form-field-input" required autocomplete="name" placeholder="Ví dụ: Nguyễn Văn A">
+                </div>
+
+                <div class="form-field-group">
+                  <label for="cfPhone">Số điện thoại hoặc Zalo</label>
+                  <input type="tel" id="cfPhone" name="phone" class="form-field-input" autocomplete="tel" placeholder="090x xxx xxx">
+                </div>
               </div>
 
-              <div class="form-field-group">
-                <label for="cfEmail">Email</label>
-                <input type="email" id="cfEmail" name="email" class="form-field-input" required autocomplete="email" placeholder="name@company.com">
-              </div>
+              <div class="form-row-2col">
+                <div class="form-field-group">
+                  <label for="cfEmail">Email</label>
+                  <input type="email" id="cfEmail" name="email" class="form-field-input" required autocomplete="email" placeholder="name@company.com">
+                </div>
 
-              <div class="form-field-group">
-                <label for="cfPhone">Số điện thoại hoặc Zalo</label>
-                <input type="tel" id="cfPhone" name="phone" class="form-field-input" autocomplete="tel" placeholder="090x xxx xxx">
-              </div>
-
-              <div class="form-field-group">
-                <label for="cfService">Bạn cần gì</label>
-                <select id="cfService" name="service" class="form-field-select" required>
-                  <option value="">Chọn một mục</option>
-                  <option>Tuyển dụng (toàn thời gian)</option>
-                  <option>Thiết kế giao diện, làm web</option>
-                  <option>SEO, đo lường hành vi người dùng</option>
-                  <option>Chatbot, công cụ AI</option>
-                  <option>Chụp ảnh, bao bì, in ấn</option>
-                </select>
+                <div class="form-field-group">
+                  <label for="cfService">Bạn cần gì</label>
+                  <select id="cfService" name="service" class="form-field-select" required>
+                    <option value="">Chọn một mục</option>
+                    <option>Tuyển dụng (toàn thời gian)</option>
+                    <option>Thiết kế giao diện, làm web</option>
+                    <option>SEO, đo lường hành vi người dùng</option>
+                    <option>Chatbot, công cụ AI</option>
+                    <option>Chụp ảnh, bao bì, in ấn</option>
+                  </select>
+                </div>
               </div>
 
               <div class="form-field-group">
                 <label for="cfMessage">Lời nhắn</label>
-                <textarea id="cfMessage" name="message" class="form-field-textarea" required placeholder="Vị trí đang tuyển, hoặc việc cần làm và thời gian dự kiến"></textarea>
+                <textarea id="cfMessage" name="message" class="form-field-textarea" rows="3" required placeholder="Vị trí đang tuyển, hoặc việc cần làm và thời gian dự kiến"></textarea>
               </div>
 
-              <button type="submit" class="pricing-btn" style="width: 100%; border: none; cursor: pointer; padding: 16px;">Gửi</button>
-              <p style="font-size: 12px; color: var(--text-dark-subtle); margin-top: 14px; text-align: center;">
-                Lời nhắn gửi qua Formspree tới email của tôi.
+              <button type="submit" class="pricing-btn contact-submit-btn">Gửi lời nhắn</button>
+              <p class="contact-form-note">
+                Lời nhắn gửi thẳng tới email của tôi qua Formspree.
               </p>
             </form>
           </div>
@@ -212,8 +222,9 @@
         <div>
           <div style="font-size: 12px; color: var(--text-light-subtle); margin-bottom: 12px;">NƠI KHÁC</div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px;">
-            <a href="https://www.behance.net/quanglee1996" target="_blank" rel="noopener">Behance ↗</a>
+            <a href="https://www.linkedin.com/in/quangle507" target="_blank" rel="noopener">LinkedIn ↗</a>
             <a href="https://github.com/quang507" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://zalo.me/0346689460" target="_blank" rel="noopener">Zalo ↗</a>
           </div>
         </div>
       </div>
@@ -225,7 +236,7 @@
     </div>
   </footer>
 
-  <script src="assets/astra.js?v=3.7"></script>
+  <script src="assets/astra.js?v=4.1"></script>
 
   <script>
     const contactForm = document.getElementById('contactForm');
