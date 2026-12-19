@@ -499,10 +499,10 @@
     hygge: {
       kicker: 'UX research và UI app di động · Đồ án khóa học',
       title: 'hygge, app tập trung không gây áp lực',
-      subtitle: 'Đồ án khóa UX Research & Strategy, đề tài FOMO và mất phương hướng khi học. Làm từ nghiên cứu, persona và luồng tới 146 màn hình trên Figma, kèm một bản demo chạy được.',
+      subtitle: 'Đồ án khóa UX Research & Strategy, đề tài FOMO và mất phương hướng khi học. Làm từ nghiên cứu, persona và luồng tới giao diện hoàn chỉnh trên Figma, kèm một bản demo chạy được.',
       year: '2026',
       role: 'Làm một mình: nghiên cứu, UX/UI, minh họa và bản demo',
-      scope: 'Kế hoạch nghiên cứu, 90 mục dữ liệu, affinity map, persona và hành trình, concept, sơ đồ trang, 13 luồng, design system, 146 màn hi-fi, bản demo',
+      scope: 'Kế hoạch nghiên cứu, 90 mục dữ liệu, affinity map, persona và hành trình, concept, sơ đồ trang, 13 luồng, design system, giao diện hi-fi, bản demo',
       tools: 'Figma · FigJam · Expo (React Native) · Google Flow',
       cover: 'media/hygge/cover.jpg',
       liveUrl: 'https://hygge-demo.vercel.app/?demo',
@@ -551,7 +551,7 @@
           ],
           ia: {
             label: 'Những gì có trong file Figma',
-            items: ['Tóm tắt nghiên cứu', 'Persona và hành trình', 'Concept', 'Sơ đồ trang', '13 luồng người dùng', 'Design system', '146 màn hình hi-fi']
+            items: ['Tóm tắt nghiên cứu', 'Persona và hành trình', 'Concept', 'Sơ đồ trang', '13 luồng người dùng', 'Design system', 'Giao diện hi-fi và prototype']
           }
         },
         {
@@ -580,9 +580,9 @@
         },
         {
           heading: 'Chấm thay cho test người dùng',
-          lead: 'Không test được với người thật, tôi dùng cognitive walkthrough và thang PURE trên 8 việc chính của app (34 bước). Mỗi vòng do AI chấm độc lập, không được xem điểm vòng trước. Sau mỗi vòng tôi tìm gốc lỗi ở luật hoặc component, sửa từ đó rồi chấm lại. Số dưới đây là của bản giữa tháng 11, lúc app có 70 màn.',
+          lead: 'Không test được với người thật, tôi dùng cognitive walkthrough và thang PURE trên 8 việc chính của app (34 bước). Mỗi vòng do AI chấm độc lập, không được xem điểm vòng trước. Sau mỗi vòng tôi tìm gốc lỗi ở luật hoặc component, sửa từ đó rồi chấm lại. Số dưới đây là của bản giữa tháng 11, chưa phải bản hiện tại.',
           metrics: [
-            { num: '10 vòng', label: 'chấm rồi sửa, từ bản 24 màn tới bản 70 màn.' },
+            { num: '10 vòng', label: 'chấm rồi sửa trong tháng 11.' },
             { num: '4 → 0', label: 'việc bị chấm đỏ, tức chỗ người dùng dễ bỏ cuộc.' },
             { num: '60 → 43', label: 'tổng điểm PURE. Điểm thấp hơn nghĩa là ít tốn công hơn.' }
           ]
@@ -598,7 +598,7 @@
           heading: 'Hiện trạng',
           metrics: [
             { num: '91 bài lofi', label: 'chia 6 kiểu nhạc trong bản demo.' },
-            { num: '146 màn hình', label: 'trong 13 luồng trên Figma, có prototype chạy được.' },
+            { num: '13 luồng', label: 'có prototype chạy được trên Figma, từ mở app tới chia sẻ tuần.' },
             { num: 'Hơn 180', label: 'bài kiểm tự động cho các luật của app trong mã nguồn bản demo. Chưa test với người dùng thật.' }
           ]
         }
@@ -1019,8 +1019,8 @@
         {
           heading: 'Đã làm xong',
           metrics: [
-            { num: '100 ký hiệu', label: 'có video mẫu và nhãn nhận diện trong bản hiện tại.' },
-            { num: '10 màn hình', label: 'đang chạy trên web, đóng gói được sang iOS và Android qua Capacitor.' },
+            { num: '100 ký hiệu', label: 'có video mẫu và nhãn nhận diện. App chạy trên web, đóng gói được sang iOS và Android.' },
+            { num: '4 vùng ký hiệu', label: 'chuẩn toàn quốc, TP.HCM, Hà Nội và Hải Phòng; video và từ điển đổi theo vùng đã chọn.' },
             { num: '0 khung hình', label: 'gửi lên máy chủ; 21 điểm khớp tay được xử lý ngay trên máy.' }
           ]
         }
