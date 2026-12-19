@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/styles/astra.css?v=4.1">
+  <link rel="stylesheet" href="assets/styles/astra.css?v=4.3">
 </head>
 <body class="hero-active">
 
@@ -153,23 +153,87 @@
       </div>
 
       <div class="timeline-items-stack">
-        <article class="timeline-card-row" id="project-lincoln">
+        <article class="timeline-card-row" id="project-hygge">
           <div class="timeline-date-block">
             <div class="timeline-date">2026</div>
-            <div class="timeline-year">Bài test</div>
+            <div class="timeline-year">Đồ án khóa học</div>
           </div>
           <div class="timeline-card">
-            <img src="media/ttg/poster.jpg" alt="Căn hộ A.09.03 dựng 3D, kèm diện tích và hướng nhìn" class="timeline-card-media" loading="lazy">
+            <img src="media/hygge/cover.jpg" alt="Căn phòng gác xép của app hygge, ban đêm" class="timeline-card-media" loading="lazy" decoding="async">
             <div class="timeline-card-meta">
-              <h3 class="timeline-card-title">Lancaster Lincoln, căn A.09.03</h3>
-              <p class="timeline-card-desc">Clip 15 giây đi từ mặt bằng tầng tới căn hộ 3D. Tường lấy thẳng từ bản vẽ PDF, dựng trong Blender, chữ ráp trong Remotion.</p>
+              <h3 class="timeline-card-title">hygge</h3>
+              <p class="timeline-card-desc">App tập trung không gây áp lực, đồ án khóa UX Research &amp; Strategy. Tôi làm từ nghiên cứu, persona, 13 luồng tới 146 màn hình trên Figma, rồi dựng bản demo chạy được.</p>
             </div>
           </div>
           <div class="timeline-roles-stack">
-            <div class="role-badge">Video 3D</div>
-            <div class="role-badge">Blender</div>
-            <div class="role-badge">Remotion</div>
-            <button type="button" class="cs-trigger-btn light" data-casestudy="lincoln" onclick="openCaseStudy('lincoln')">Xem case study</button>
+            <div class="role-badge">UX research</div>
+            <div class="role-badge">UI app</div>
+            <div class="role-badge">Làm một mình</div>
+            <button type="button" class="cs-trigger-btn light" data-casestudy="hygge" onclick="openCaseStudy('hygge')">Xem case study</button>
+            <a href="https://hygge-demo.vercel.app/?demo" target="_blank" rel="noopener" class="timeline-view-link">Mở bản demo ↗</a>
+          </div>
+        </article>
+
+        <article class="timeline-card-row" id="project-vslv">
+          <div class="timeline-date-block">
+            <div class="timeline-date">2026</div>
+            <div class="timeline-year">Đang chạy</div>
+          </div>
+          <div class="timeline-card">
+            <img src="media/vslv-cover.jpg" alt="VSLV, app học ngôn ngữ ký hiệu Việt" class="timeline-card-media" loading="lazy" decoding="async">
+            <div class="timeline-card-meta">
+              <h3 class="timeline-card-title">VSLV</h3>
+              <p class="timeline-card-desc">App học ngôn ngữ ký hiệu Việt Nam. Người tự học qua video không biết tay mình sai ở đâu, nên tôi thiết kế luồng làm theo trước camera và được chỉ đúng ngón cần sửa.</p>
+            </div>
+          </div>
+          <div class="timeline-roles-stack">
+            <div class="role-badge">UX/UI</div>
+            <div class="role-badge">Trợ năng</div>
+            <div class="role-badge">Trưởng nhóm 3 người</div>
+            <button type="button" class="cs-trigger-btn light" data-casestudy="vslv" onclick="openCaseStudy('vslv')">Xem case study</button>
+            <a href="https://quang507.github.io/VSL/" target="_blank" rel="noopener" class="timeline-view-link">Mở app ↗</a>
+          </div>
+        </article>
+
+        <article class="timeline-card-row" id="project-radar">
+          <div class="timeline-date-block">
+            <div class="timeline-date">2025</div>
+            <div class="timeline-year">Đang chạy</div>
+          </div>
+          <div class="timeline-card">
+            <img src="media/shot-nhadat-radar.jpg" alt="Trang chủ NhaDat Radar" class="timeline-card-media" loading="lazy" decoding="async">
+            <div class="timeline-card-meta">
+              <h3 class="timeline-card-title">NhaDat Radar</h3>
+              <p class="timeline-card-desc">Cùng một căn nhà thường bị đăng lại nhiều lần với giá khác nhau. Tôi thiết kế và dựng trang gom tin từ 9 nguồn, gộp tin trùng rồi đặt lên bản đồ. Ngày 19/12/2026 trang có 14.687 tin ở 93 quận huyện.</p>
+            </div>
+          </div>
+          <div class="timeline-roles-stack">
+            <div class="role-badge">Thiết kế sản phẩm</div>
+            <div class="role-badge">Mobile-first</div>
+            <div class="role-badge">Làm một mình</div>
+            <button type="button" class="cs-trigger-btn light" data-casestudy="radar" onclick="openCaseStudy('radar')">Xem case study</button>
+            <a href="https://nhadatradar.com" target="_blank" rel="noopener" class="timeline-view-link">Mở nhadatradar.com ↗</a>
+          </div>
+        </article>
+
+        <article class="timeline-card-row" id="project-goi">
+          <div class="timeline-date-block">
+            <div class="timeline-date">2026</div>
+            <div class="timeline-year">Hoàn thành</div>
+          </div>
+          <div class="timeline-card">
+            <img src="media/goi-1.jpg" alt="Hộp giấy của xưởng bao bì GÓI" class="timeline-card-media" loading="lazy" decoding="async">
+            <div class="timeline-card-meta">
+              <h3 class="timeline-card-title">Xưởng bao bì GÓI</h3>
+              <p class="timeline-card-desc">Chủ shop nhỏ ngại hỏi giá in hộp vì không rành thuật ngữ nhà in. Tôi làm nhận diện, chụp ảnh sản phẩm và thiết kế website 11 trang công khai giá từ 100 hộp, kèm bot báo giá.</p>
+            </div>
+          </div>
+          <div class="timeline-roles-stack">
+            <div class="role-badge">Nhận diện</div>
+            <div class="role-badge">Design system</div>
+            <div class="role-badge">Website</div>
+            <button type="button" class="cs-trigger-btn light" data-casestudy="goi" onclick="openCaseStudy('goi')">Xem case study</button>
+            <a href="https://goi-v2.vercel.app" target="_blank" rel="noopener" class="timeline-view-link">Mở web GÓI ↗</a>
           </div>
         </article>
 
@@ -179,16 +243,16 @@
             <div class="timeline-year">Đang làm</div>
           </div>
           <div class="timeline-card">
-            <img src="media/nyah-photo-2.jpg" alt="Căn mẫu Ny'ah Phú Định" class="timeline-card-media" loading="lazy">
+            <img src="media/nyah-photo-2.jpg" alt="Căn mẫu Ny'ah Phú Định" class="timeline-card-media" loading="lazy" decoding="async">
             <div class="timeline-card-meta">
               <h3 class="timeline-card-title">Ny'ah Phú Định</h3>
-              <p class="timeline-card-desc">Compound 50 căn ở Quận 8. Tôi chụp ảnh, thiết kế và dựng landing page, rồi xem heatmap để sửa lại giao diện.</p>
+              <p class="timeline-card-desc">Compound 50 căn ở Quận 8. Tôi chụp ảnh căn mẫu, thiết kế landing page, rồi xem bản ghi phiên trên Clarity để đưa ảnh thật lên đầu trang và rút form đặt lịch còn 2 ô.</p>
             </div>
           </div>
           <div class="timeline-roles-stack">
-            <div class="role-badge">UI/UX</div>
-            <div class="role-badge">Landing page</div>
             <div class="role-badge">Ảnh kiến trúc</div>
+            <div class="role-badge">Landing page</div>
+            <div class="role-badge">Nhã Đạt</div>
             <button type="button" class="cs-trigger-btn light" data-casestudy="nyah" onclick="openCaseStudy('nyah')">Xem case study</button>
           </div>
         </article>
@@ -199,59 +263,17 @@
             <div class="timeline-year">Đang làm</div>
           </div>
           <div class="timeline-card">
-            <img src="media/npd/cover.jpg" alt="Ấn phẩm Ny'ah Phú Định: sale kit, datasheet, standee" class="timeline-card-media" loading="lazy">
+            <img src="media/npd/cover.jpg" alt="Ấn phẩm Ny'ah Phú Định: sale kit, datasheet, standee" class="timeline-card-media" loading="lazy" decoding="async">
             <div class="timeline-card-meta">
               <h3 class="timeline-card-title">Ấn phẩm Ny'ah Phú Định</h3>
-              <p class="timeline-card-desc">Sale kit, datasheet mẫu nhà, biển bảng công trường và bài đăng, cùng một thông điệp và một hệ màu.</p>
+              <p class="timeline-card-desc">Một câu định vị đi qua sale kit, 5 tờ datasheet mẫu nhà, biển bảng công trường và bài fanpage. File in tôi dựng theo kích thước đo tại chỗ lắp.</p>
             </div>
           </div>
           <div class="timeline-roles-stack">
             <div class="role-badge">Sale kit</div>
             <div class="role-badge">In ấn</div>
-            <div class="role-badge">Social</div>
+            <div class="role-badge">Bài đăng fanpage</div>
             <button type="button" class="cs-trigger-btn light" data-casestudy="nyahprint" onclick="openCaseStudy('nyahprint')">Xem case study</button>
-          </div>
-        </article>
-
-        <article class="timeline-card-row" id="project-vslv">
-          <div class="timeline-date-block">
-            <div class="timeline-date">2026</div>
-            <div class="timeline-year">Đang chạy</div>
-          </div>
-          <div class="timeline-card">
-            <img src="media/vslv-cover.jpg" alt="VSLV, app học ngôn ngữ ký hiệu Việt" class="timeline-card-media" loading="lazy">
-            <div class="timeline-card-meta">
-              <h3 class="timeline-card-title">VSLV</h3>
-              <p class="timeline-card-desc">App học ngôn ngữ ký hiệu Việt Nam. Xem mẫu, làm theo trước camera, máy chấm đúng sai ngay trong trình duyệt.</p>
-            </div>
-          </div>
-          <div class="timeline-roles-stack">
-            <div class="role-badge">Figma</div>
-            <div class="role-badge">Design system</div>
-            <div class="role-badge">Next.js</div>
-            <button type="button" class="cs-trigger-btn light" data-casestudy="vslv" onclick="openCaseStudy('vslv')">Xem case study</button>
-            <a href="https://quang507.github.io/VSL/" target="_blank" rel="noopener" class="timeline-view-link">Mở app ↗</a>
-          </div>
-        </article>
-
-        <article class="timeline-card-row" id="project-goi">
-          <div class="timeline-date-block">
-            <div class="timeline-date">2026</div>
-            <div class="timeline-year">Hoàn thành</div>
-          </div>
-          <div class="timeline-card">
-            <img src="media/goi-1.jpg" alt="Bao bì GÓI" class="timeline-card-media" loading="lazy">
-            <div class="timeline-card-meta">
-              <h3 class="timeline-card-title">Xưởng bao bì GÓI</h3>
-              <p class="timeline-card-desc">Nhận diện, ảnh sản phẩm và website 11 trang. Kèm bot báo giá hộp giấy, đã thử trên 1.400 đơn mẫu.</p>
-            </div>
-          </div>
-          <div class="timeline-roles-stack">
-            <div class="role-badge">Design system</div>
-            <div class="role-badge">Website</div>
-            <div class="role-badge">Bot báo giá</div>
-            <button type="button" class="cs-trigger-btn light" data-casestudy="goi" onclick="openCaseStudy('goi')">Xem case study</button>
-            <a href="https://goi-v2.vercel.app" target="_blank" rel="noopener" class="timeline-view-link">Mở web GÓI ↗</a>
           </div>
         </article>
 
@@ -261,38 +283,36 @@
             <div class="timeline-year">Đã bàn giao</div>
           </div>
           <div class="timeline-card">
-            <img src="media/shot-nyah-landing.jpg" alt="Landing page Villa Ny'ah" class="timeline-card-media" loading="lazy">
+            <img src="media/shot-nyah-landing.jpg" alt="Landing page Villa Ny'ah" class="timeline-card-media" loading="lazy" decoding="async">
             <div class="timeline-card-meta">
               <h3 class="timeline-card-title">Villa Ny'ah ven sông</h3>
-              <p class="timeline-card-desc">Landing page cho khu biệt thự ven sông Cầu Tràm. Thiết kế trên Figma, tự code, chỉnh vị trí nút đặt lịch theo heatmap.</p>
+              <p class="timeline-card-desc">Landing page cho khu biệt thự ven sông Cầu Tràm. Tôi thiết kế trên Figma, dựng trang, rồi dời nút đặt lịch theo heatmap.</p>
             </div>
           </div>
           <div class="timeline-roles-stack">
-            <div class="role-badge">Figma</div>
-            <div class="role-badge">Frontend</div>
+            <div class="role-badge">UI landing page</div>
+            <div class="role-badge">Nhã Đạt</div>
             <button type="button" class="cs-trigger-btn light" data-casestudy="nyah" onclick="openCaseStudy('nyah')">Xem case study</button>
             <a href="https://polite-hamster-cf3510.netlify.app/" target="_blank" rel="noopener" class="timeline-view-link">Xem demo ↗</a>
           </div>
         </article>
 
-        <article class="timeline-card-row" id="project-radar">
+        <article class="timeline-card-row" id="project-lincoln">
           <div class="timeline-date-block">
-            <div class="timeline-date">2025</div>
-            <div class="timeline-year">Đang chạy</div>
+            <div class="timeline-date">2026</div>
+            <div class="timeline-year">Bài test</div>
           </div>
           <div class="timeline-card">
-            <img src="media/shot-nhadat-radar.jpg" alt="Trang chủ NhaDat Radar" class="timeline-card-media" loading="lazy">
+            <img src="media/ttg/poster.jpg" alt="Căn hộ A.09.03 dựng 3D, kèm diện tích và hướng nhìn" class="timeline-card-media" loading="lazy" decoding="async">
             <div class="timeline-card-meta">
-              <h3 class="timeline-card-title">NhaDat Radar</h3>
-              <p class="timeline-card-desc">Trang tìm nhà đất gom tin từ 9 nguồn: hơn 22.700 tin ở 116 quận huyện, tự lọc tin trùng, có bản đồ và định giá bằng AI.</p>
+              <h3 class="timeline-card-title">Lancaster Lincoln, căn A.09.03</h3>
+              <p class="timeline-card-desc">Clip 15 giây đi từ mặt bằng tầng vào căn hộ 3D. Tôi dựng tường theo đúng nét bản vẽ PDF trong Blender, phần chữ và diện tích làm trong Remotion.</p>
             </div>
           </div>
           <div class="timeline-roles-stack">
-            <div class="role-badge">Figma</div>
-            <div class="role-badge">Next.js</div>
-            <div class="role-badge">Supabase</div>
-            <button type="button" class="cs-trigger-btn light" data-casestudy="radar" onclick="openCaseStudy('radar')">Xem case study</button>
-            <a href="https://nhadatradar.com" target="_blank" rel="noopener" class="timeline-view-link">Mở nhadatradar.com ↗</a>
+            <div class="role-badge">Video 3D</div>
+            <div class="role-badge">Bài test tuyển dụng</div>
+            <button type="button" class="cs-trigger-btn light" data-casestudy="lincoln" onclick="openCaseStudy('lincoln')">Xem case study</button>
           </div>
         </article>
       </div>
@@ -452,6 +472,6 @@
     </div>
   </footer>
 
-  <script src="assets/astra.js?v=4.1"></script>
+  <script src="assets/astra.js?v=4.6"></script>
 </body>
 </html>

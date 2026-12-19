@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Astra CSS -->
-  <link rel="stylesheet" href="assets/styles/astra.css?v=4.1">
+  <link rel="stylesheet" href="assets/styles/astra.css?v=4.3">
 </head>
 <body>
 
@@ -210,40 +210,36 @@
           <h2 class="section-big-title">Kỹ năng</h2>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px; margin-top: 50px;">
-          <div>
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 20px; border-bottom: 1px solid var(--border-dark); padding-bottom: 12px;">Thiết kế và code</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Figma</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Design system</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Next.js / React</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">TypeScript</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Tailwind CSS</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Supabase</span>
-            </div>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <h3 class="skill-title">Nghiên cứu và luồng người dùng</h3>
+            <p class="skill-desc">Tìm xem người dùng vướng ở đâu, rồi dựng persona, hành trình, user story và luồng trước khi vẽ màn hình.</p>
+            <p class="skill-tools">Figma · FigJam</p>
           </div>
-
-          <div>
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 20px; border-bottom: 1px solid var(--border-dark); padding-bottom: 12px;">Đo lường</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Microsoft Clarity</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Google Analytics 4</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Search Console</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">SEO</span>
-            </div>
+          <div class="skill-item">
+            <h3 class="skill-title">Giao diện và design system</h3>
+            <p class="skill-desc">Thiết kế màn hình cho web và app, kèm bộ màu, chữ và component dùng lại được ở mọi trang.</p>
+            <p class="skill-tools">Figma</p>
           </div>
-
-          <div>
-            <h3 style="font-size: 18px; font-weight: 600; margin-bottom: 20px; border-bottom: 1px solid var(--border-dark); padding-bottom: 12px;">AI và hình ảnh</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Claude Code · Cursor</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Gemini API</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Python</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">ComfyUI</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Photoshop · Illustrator · Lightroom</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">Ảnh kiến trúc</span>
-              <span class="role-badge" style="background:#EBEAE8; color:#000; border-color:#D8D7D4;">File in CMYK</span>
-            </div>
+          <div class="skill-item">
+            <h3 class="skill-title">Dựng web từ thiết kế</h3>
+            <p class="skill-desc">Tự dựng bản chạy được từ chính file thiết kế của mình, dùng Claude Code và Cursor để viết code nhanh hơn.</p>
+            <p class="skill-tools">Next.js · React · TypeScript · Tailwind CSS · Supabase</p>
+          </div>
+          <div class="skill-item">
+            <h3 class="skill-title">Đo rồi sửa</h3>
+            <p class="skill-desc">Đọc heatmap và bản ghi phiên để biết người xem dừng ở đâu, sau đó sửa bố cục và form theo đó.</p>
+            <p class="skill-tools">Microsoft Clarity · Google Analytics 4 · Search Console</p>
+          </div>
+          <div class="skill-item">
+            <h3 class="skill-title">Ảnh và in ấn</h3>
+            <p class="skill-desc">Chụp ảnh kiến trúc, nội thất. Làm sale kit, biển bảng và file in theo đúng kích thước thi công.</p>
+            <p class="skill-tools">Lightroom · Photoshop · Illustrator · InDesign</p>
+          </div>
+          <div class="skill-item">
+            <h3 class="skill-title">Video và hình ảnh bằng AI</h3>
+            <p class="skill-desc">Làm video theo kịch bản, giữ nhân vật và bối cảnh đồng nhất giữa các cảnh; dựng 3D từ bản vẽ.</p>
+            <p class="skill-tools">Google Flow · ComfyUI · Premiere Pro · Blender · Remotion</p>
           </div>
         </div>
       </div>
@@ -289,6 +285,6 @@
     </div>
   </footer>
 
-  <script src="assets/astra.js?v=4.1"></script>
+  <script src="assets/astra.js?v=4.6"></script>
 </body>
 </html>

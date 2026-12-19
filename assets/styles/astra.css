@@ -3103,3 +3103,17 @@ button.tool-badge:focus-visible { outline: 2px solid #111; outline-offset: 2px; 
   height: auto;
   aspect-ratio: 16 / 10;
 }
+
+/* ===== Về tôi: Kỹ năng viết thành việc làm được, công cụ ghi nhỏ bên dưới ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 40px;
+  margin-top: 50px;
+}
+@media (max-width: 960px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .skills-grid { grid-template-columns: 1fr; gap: 32px; } }
+.skill-item { border-top: 1px solid var(--border-dark); padding-top: 16px; }
+.skill-title { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 8px; }
+.skill-desc { font-size: 15px; line-height: 1.6; color: var(--text-dark-muted); margin-bottom: 12px; }
+.skill-tools { font-size: 13px; line-height: 1.5; color: var(--text-dark-subtle); }
